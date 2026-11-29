@@ -1,0 +1,129 @@
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk .insight-content b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short-label{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid-label{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai-label{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+@media(min-width:600px){
+  .impact-row{flex-direction:row;}
+  .impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+</style>
+
+<div class="wrap">
+
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">자동차리스 감가비 규제 강화·경쟁사 중고차 플랫폼 고도화 흐름 속, 오토금융 상품 운영 기준 및 고객 안내 체계 점검 포인트 부각</div>
+  </div>
+
+  <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+  <div class="event-card">
+    <div class="event-text">금감원, 자동차리스 가치감가비 산정기준 불투명 문제를 신규 소비자 위험요인으로 선정·개선 착수</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">리스사별 감가비 산정방식 상이·사전고지 미흡 → 계약 단계 공시 강화 방향으로 제도 정비 예고</div>
+  </div>
+  <div class="event-card" style="margin-bottom:16px;">
+    <div class="event-text">우리금융캐피탈, 중고차 전문 지점 신설·D2C 플랫폼 전환·AI 차량 추천 도입 등 중고차금융 경쟁력 확대 가속</div>
+  </div>
+
+  <div class="section-title">💥 핵심 인사이트</div>
+  <div class="insight-opportunity">
+    <div class="insight-title">기회 요인</div>
+    <div class="insight-content">감가비 산정기준 공시 강화 흐름은 기준이 명확한 사업자에게 <b>소비자 신뢰 우위</b> 확보 기회로 작용 가능.<br>중고차금융 경쟁 심화 속 플랫폼·AI 기반 고객접점 차별화가 시장 점유율 확대의 핵심 레버리지로 부상.</div>
+  </div>
+  <div class="insight-risk">
+    <div class="insight-title">위협/리스크 요인</div>
+    <div class="insight-content"><b>금감원 가치감가비 점검</b> 과정에서 산정 기준 미비 또는 고지 절차 불충분 시 개선 지도 대상 포함 가능성 존재.<br>경쟁사의 중고차 D2C 플랫폼·AI 추천 서비스 고도화로 고객 유입 경쟁 부담 요인 확대 흐름.</div>
+  </div>
+
+  <div class="section-title" style="margin-bottom:8px;">영향 시점</div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot short"></div>
+      <div class="tl-label short">단기</div>
+      <div class="tl-content short">감가비 규제 대응</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot mid"></div>
+      <div class="tl-label mid">중기</div>
+      <div class="tl-content mid">중고차금융 플랫폼 경쟁 대응</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot long"></div>
+      <div class="tl-label long">장기</div>
+      <div class="tl-content long">해당 없음</div>
+    </div>
+  </div>
+
+  <div class="section-title">🏢 경쟁사 동향</div>
+  <div class="competitor-card">
+    <div class="competitor-content">우리금융캐피탈은 기동호 대표 연임 확정 후 중고차 전문 지점 <b>4개소 신설</b>, 자체 플랫폼 '우리WON카'의 D2C 구조 전환 및 AI 기반 초개인화 차량 추천 서비스 도입을 추진 중이며, 해당 기사 발행 기준 직전 분기 중고차 취급액이 전분기 대비 <b>4배 증가</b>한 것으로 확인됨.</div>
+  </div>
+
+  <div class="section-title">🎯 영향도 분석</div>
+  <div class="impact-row">
+    <div class="impact-label short-label">단기 기회/리스크</div>
+    <div class="impact-content">자동차리스 계약 내 <b>가치감가비 산정기준 명시 여부</b> 및 사전고지 절차 적정성 점검 필요.<br>금감원 리스사 전반 점검 착수 전 자체 약정서·안내 체계 선제 정비 검토 요.</div>
+  </div>
+  <div class="impact-row">
+    <div class="impact-label mid-label">중기 고려사항</div>
+    <div class="impact-content">경쟁사의 중고차 플랫폼 고도화·AI 고객접점 확대에 대응한 <b>중고차금융 디지털 채널 전략</b> 재점검 필요.<br>감가비 규제 표준화 방향 구체화 시 리스 상품 수익구조 영향 분석 및 약관 개정 대응 방향 사전 검토 요.</div>
+  </div>
+  <div class="impact-row" style="margin-bottom:16px;">
+    <div class="impact-label ai-label">AI 분석 제안</div>
+    <div class="impact-content">① 자사 자동차리스 계약 데이터 기반으로 감가비 분쟁 발생 패턴 분석 → 고위험 계약 유형 사전 식별 모델 검토.<br>② 중고차금융 고객 행동 데이터 활용, 플랫폼 유입·전환율 제고를 위한 AI 기반 상품 추천 로직 적용 가능성 검토.</div>
+  </div>
+
+  <div class="section-title">🔗 출처 기사</div>
+  <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,<br>현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+  <div class="source-card">
+    <a href="https://www.fntimes.com/html/view.php?ud=2026112919115917648a55064dd1_18" target="_blank">→ 기동호 우리금융캐피탈 대표, 1년 연임 성공…투자·중고차 금융 확대 탄력 [임종룡 2기 우리금융 인사]</a>
+  </div>
+  <div class="source-card">
+    <a href="http://sateconomy.co.kr/news/view/1065603429465245" target="_blank">→ 금감원, 자동차리스 감가비 산정기준 손본다</a>
+  </div>
+
+</div>
