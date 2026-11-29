@@ -1,0 +1,190 @@
+<style>
+  body {
+    background: #F5F4F0;
+    font-family: -apple-system, 'Malgun Gothic', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  .wrap {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2C2C2A;
+    margin-bottom: 8px;
+  }
+  /* 오늘의 지역 요약 */
+  .brief-card {
+    background: #E6F1FB;
+    border-left: 4px solid #185FA5;
+    border-radius: 0;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+  }
+  .brief-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #185FA5;
+    margin-bottom: 6px;
+  }
+  .brief-body {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #0C447C;
+    margin: 0;
+  }
+  /* 주요 이슈 */
+  .issue-card {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+    border: 1px solid #E8E6DE;
+  }
+  .issue-tags {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+  .tag {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .tag-region {
+    background: #EEEDFE;
+    color: #3C3489;
+  }
+  .tag-정치 { background: #F3E8FF; color: #6D28D9; }
+  .tag-경제 { background: #DCFCE7; color: #047857; }
+  .tag-산업 { background: #DCFCE7; color: #047857; }
+  .tag-사회 { background: #FAEEDA; color: #854F0B; }
+  .tag-재해 { background: #FCEBEB; color: #A32D2D; }
+  .tag-국제관계 { background: #E6F1FB; color: #185FA5; }
+  .tag-외교 { background: #E6F1FB; color: #185FA5; }
+  .tag-규제 { background: #FEF3C7; color: #B45309; }
+  .tag-정책 { background: #FEF3C7; color: #B45309; }
+  .issue-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #2C2C2A;
+    margin: 0;
+  }
+  .issue-text b { color: #A32D2D; }
+  /* 참고 시 유의점 */
+  .note-card {
+    background: #FEF3C7;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    border-left: 3px solid #B45309;
+  }
+  .note-content {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #633806;
+    margin: 0;
+  }
+  .note-content b { color: #A32D2D; }
+  /* 출처 기사 */
+  .source-note {
+    font-size: 11px;
+    color: #888780;
+    margin-bottom: 8px;
+    line-height: 1.5;
+  }
+  .source-card {
+    background: #F1EFE8;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+  }
+  .source-card a {
+    color: #185FA5;
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+</style>
+
+<div class="wrap">
+
+  <div class="section-title">🌏 오늘의 지역 요약</div>
+  <div class="brief-card">
+    <div class="brief-label">TODAY BRIEF</div>
+    <p class="brief-body">미얀마에서 군부의 민간인 거주지 연속 공습으로 <b>사흘간 70명 이상</b> 사망 사태 발생. 캄보디아에서는 한국·캄보디아 공동 코리아전담반 운영 <b>1년</b> 만에 한국인 납치·감금 신고 <b>93%</b> 감소, 단 범죄조직의 베트남·말레이시아·카자흐스탄 이동 풍선효과 확인.</p>
+  </div>
+
+  <div class="section-title">📌 주요 이슈</div>
+
+  <div class="issue-card">
+    <div class="issue-tags">
+      <span class="tag tag-region">미얀마</span>
+      <span class="tag tag-재해">재해</span>
+    </div>
+    <p class="issue-text">미얀마 정부군이 <b>2026년 11월 26~28일</b> 샨주 피란민 결혼식장·라카인주 시장·마궤주 학교·사원 등을 연속 공습, <b>사흘간 70명 이상</b> 사망 및 다수 부상 발생. 민간인 밀집 지역 대상 공습 지속 흐름.</p>
+  </div>
+
+  <div class="issue-card">
+    <div class="issue-tags">
+      <span class="tag tag-region">미얀마</span>
+      <span class="tag tag-국제관계">국제관계</span>
+    </div>
+    <p class="issue-text">미얀마 민주 진영 임시정부 국민통합정부(NUG), 정부군의 무차별 공격을 전쟁범죄·제네바협약 위반으로 규탄. 국제 분쟁 감시기관 ACLED, <b>2021년 쿠데타</b> 이후 내전 누적 사망자 <b>10만 명 초과</b> 추산.</p>
+  </div>
+
+  <div class="issue-card">
+    <div class="issue-tags">
+      <span class="tag tag-region">캄보디아</span>
+      <span class="tag tag-사회">사회</span>
+    </div>
+    <p class="issue-text">한국·캄보디아 공동 코리아전담반이 <b>2025년 12월~2026년 10월</b> 운영 기간 중 70여 차례 합동작전으로 초국가 범죄 사범 <b>289명</b> 검거, 한국인 납치·감금 피해 신고 <b>93%</b> 감소 확인.</p>
+  </div>
+
+  <div class="issue-card">
+    <div class="issue-tags">
+      <span class="tag tag-region">캄보디아</span>
+      <span class="tag tag-사회">사회</span>
+    </div>
+    <p class="issue-text">캄보디아 단속 강화 이후 온라인 스캠 범죄조직이 베트남·말레이시아·카자흐스탄 등 주변국으로 이동하는 풍선효과 심화. <b>2026년 1~8월</b> 베트남 내 해외 스캠 피의자 검거 수 전년 동기 대비 약 <b>3배</b> 증가 흐름. 주변국 동향 주시 필요.</p>
+  </div>
+
+  <div class="issue-card" style="margin-bottom:16px;">
+    <div class="issue-tags">
+      <span class="tag tag-region">라오스</span>
+      <span class="tag tag-산업">산업</span>
+    </div>
+    <p class="issue-text">농업 ICT 기업 와이비즈(숭실대 캠퍼스타운 입주)가 <b>2026년 7~11월</b> 라오스 비엔티안에서 라오스 농임업연구소(NAFRI)와 AI·RFID 기반 디지털 축산관리 시스템 실증 완료, 국가 단위 축산정보 통합관리체계 확대 논의 진행 중.</p>
+  </div>
+
+  <div class="section-title">⚠️ 참고 시 유의점</div>
+  <div class="note-card">
+    <p class="note-content">미얀마 샨주·라카인주·마궤주 일대에서 정부군의 민간인 거주지 공습이 <b>2026년 11월</b> 현재 지속되고 있어, 해당 지역 내 인원 이동 및 체류 관련 동향 모니터링 대상. 캄보디아 내 스캠 범죄조직의 베트남·말레이시아·카자흐스탄 이동 흐름이 확인되어, 해당 국가 내 유사 범죄 동향 주시 필요.</p>
+  </div>
+
+  <div class="section-title">🔗 출처 기사</div>
+  <p class="source-note">아래 출처 기사는 본문 내용을 기준으로 검토했으며,<br>글로벌 담당 부서가 참고할 만한 내용만 선별·반영했습니다.</p>
+
+  <div class="source-card">
+    <a href="https://www.newsis.com/view/NISX20261129_0003887705" target="_blank">→ 미얀마군, 결혼식장·시장 잇단 공습…사흘 새 70명 넘게 사망</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.ytn.co.kr/_ln/0104_202611291453112183" target="_blank">→ 미얀마군, 반군 내전 지역 4차례 공습...59명 사망</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.donga.com/news/Society/article/all/20261129/135109592/1" target="_blank">→ 캄보디아 '코리아전담반' 1년간 289명 검거…韓 납치·감금 신고 93% 급감</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.segye.com/newsView/20261129508927?OutUrl=naver" target="_blank">→ 캄보디아 '코리아전담반' 1년… 韓 납치·감금 신고 93% 뚝</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.naeil.com/news/read/610465?ref=naver" target="_blank">→ 숭실대 입주기업, 라오스 디지털 축산관리 실증</a>
+  </div>
+
+</div>
