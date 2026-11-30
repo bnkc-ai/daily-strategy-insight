@@ -1,0 +1,139 @@
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk .insight-content b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short-label{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid-label{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai-label{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+@media(min-width:600px){
+  .impact-row{flex-direction:row;}
+  .impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+</style>
+<div class="wrap">
+
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">여신전문금융업감독규정 개정안으로 캐피탈사 렌탈 취급한도 최대 <b>2배 확대</b> 가능성 → 장기렌터카·중고차금융 시장 구조 변화 점검 포인트 부상</div>
+  </div>
+
+  <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+  <div class="event-card">
+    <div class="event-text">금융위, <b>여신전문금융업감독규정 개정안</b> 예고 — 캐피탈사 렌탈 취급한도 최대 2배 확대 및 물건별 한도 폐지 추진</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">중소 렌터카 3단체, 청와대 앞 기자회견 및 대통령비서실 의견서 제출로 개정안 철회 요구</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">금융회사군 렌터카 등록 비중이 <b>2026년 9월 말 기준 44.8%</b>로, 2021년 말 이후 38.6% 증가 — 시장 쏠림 심화 흐름</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">코오롱모빌리티, 신차·인증중고차·경매 연계 '모빌리티 라이프사이클' 전략 구체화 — 중고차 시세 데이터를 금융상품 설계에 활용 가능성 언급</div>
+  </div>
+  <div class="event-card" style="margin-bottom:16px;">
+    <div class="event-text">국회 조세소위, 국내 전기차 생산 세액공제 법안 의결 — 본회의 통과 절차 잔존</div>
+  </div>
+
+  <div class="section-title">💥 핵심 인사이트</div>
+  <div class="insight-opportunity">
+    <div class="insight-title">기회 요인</div>
+    <div class="insight-content"><b>렌탈 취급한도 확대</b> 개정안 시행 시 장기렌터카 영업 확대 여력 증가 — 할부금융자산을 한도 산입에 활용 가능한 구조로 전환 기대.<br>코오롱모빌리티 등 딜러사의 중고차 시세 데이터 외부 판매 움직임 → 잔존가치 기반 금융상품 설계 고도화 참고 가능.</div>
+  </div>
+  <div class="insight-risk">
+    <div class="insight-title">위협/리스크 요인</div>
+    <div class="insight-content">렌터카업계 집단 반발 및 관계부처 협의 요구로 <b>개정안 시행 지연·수정</b> 가능성 — 한도 확대 전략 수립 시 불확실성 요인으로 작용.<br>중소 렌터카사의 조달금리 격차(연 <b>8.14~12.08%</b> vs 캐피탈사 평균 <b>3.40~4.26%</b>) 공론화 → 캐피탈사 렌탈 사업 확대에 대한 규제·여론 부담 요인 상존.</div>
+  </div>
+  <div class="section-title">영향 시점</div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot short"></div>
+      <div class="tl-label short">단기</div>
+      <div class="tl-content short">개정안 의견제출 마감 <b>2026년 12월 2일</b> 전후</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot mid"></div>
+      <div class="tl-label mid">중기</div>
+      <div class="tl-content mid">금융위 <b>2027년 1분기</b> 개정 완료 목표</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot long"></div>
+      <div class="tl-label long">장기</div>
+      <div class="tl-content long">해당 없음</div>
+    </div>
+  </div>
+
+  <div class="section-title">🏢 경쟁사 동향</div>
+  <div class="competitor-card">
+    <div class="competitor-content">캐피탈업계 관계자(복수사 공동 입장)는 렌탈 한도 확대가 대형 렌터카사의 시장 독점을 견제하고 소비자 선택권을 확대한다는 논리로 개정안을 지지하며, 중소 렌터카사와의 상생 방안(대출 한도 확대·단기 대여 고객 연결)을 병행 추진한다는 입장을 공개적으로 표명.</div>
+  </div>
+
+  <div class="section-title">🎯 영향도 분석</div>
+  <div class="impact-row">
+    <div class="impact-label short-label">단기 기회/리스크</div>
+    <div class="impact-content"><b>2026년 12월 2일</b> 의견제출 마감 후 개정안 수정·보류 여부 모니터링 강화 필요 — 한도 산입 방식 변경 시 렌탈 취급 전략 재점검 대응 검토.<br>중소 렌터카사 할부금융 취급 시 렌탈 한도 연동 구조 관련 내부 여신 운용 기준 사전 점검 필요.</div>
+  </div>
+  <div class="impact-row">
+    <div class="impact-label mid-label">중기 고려사항</div>
+    <div class="impact-content"><b>2027년 1분기</b> 개정 완료 목표 시점에 맞춰 장기렌터카 취급 한도 확대 활용 방안 및 물건별 한도 폐지에 따른 포트폴리오 재편 전략 검토 요.<br>코오롱모빌리티 등 딜러사 중고차 시세 데이터 외부 유통 확대 흐름 → 잔존가치 예측 모델 고도화 및 데이터 제휴 가능성 전략 검토 필요.</div>
+  </div>
+  <div class="impact-row" style="margin-bottom:16px;">
+    <div class="impact-label ai-label">AI 분석 제안</div>
+    <div class="impact-content">① 현재 보유 할부금융자산·리스자산 규모 기반으로 개정안 시행 시 렌탈 한도 증가분 시뮬레이션 — 영업 확대 가능 규모 사전 산출 검토.<br>② 중고차 경매 시세 데이터(코오롱오토옥션 등) 활용 가능성 검토 — 리스·렌터카 반납 차량 잔존가치 예측 정확도 제고 방향 점검.</div>
+  </div>
+
+  <div class="section-title">🔗 출처 기사</div>
+  <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며, 현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+  <div class="source-card">
+    <a href="https://www.mt.co.kr/industry/2026/11/30/2026113017155346034" target="_blank">→ 靑에 간 렌터카 3단체 "한도 확대 철회" 촉구 vs 캐피탈업계 "소비자 편익 확대"</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.sedaily.com/article/20120897?ref=naver" target="_blank">→ 靑 찾은 렌터카업계…캐피탈사 렌탈 취급한도 확대 철회 요청</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.fnnews.com/news/202611301535304352" target="_blank">→ 렌터카업계 "캐피탈사 렌털 한도 확대 철회하라"...대통령비서실에 의견서 전달</a>
+  </div>
+  <div class="source-card">
+    <a href="https://www.ebn.co.kr/news/articleView.html?idxno=1732309" target="_blank">→ 최현석 코오롱모빌리티 대표 "신차·중고차 시너지 키운다"</a>
+  </div>
+
+</div>
