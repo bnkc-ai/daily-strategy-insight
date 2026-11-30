@@ -1,0 +1,153 @@
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk .insight-content b{color:#A32D2D;}
+
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short-label{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid-label{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai-label{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+
+@media(min-width:600px){
+  .impact-row{flex-direction:row;}
+  .impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+</style>
+
+<div class="wrap">
+
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">금융권 전반에 AI 활용 해킹 연쇄 발생 및 보안 투자 확대 흐름 속, AI 자체구축·내재화 전략과 망분리 규제 완화 논의가 동시에 가속화 → IT 보안·AI 역량 점검 포인트 부각</div>
+  </div>
+
+  <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+  <div class="event-card">
+    <div class="event-text">금융권 전반에 <b>AI 활용 해킹</b> 연쇄 발생 (거래소·금투협·제주은행 등)</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">인터넷우체국 해킹으로 <b>73만 명</b> 개인정보 유출, 피해 규모 6배 이상 확대</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">2025년 금융사 AI 자체구축 예산 <b>46.6% 급증</b>, 위탁운영 예산 73.4% 감소</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">금융사 평균 정보보호 예산 <b>IT 예산의 10.2%</b>로 3년 연속 상승</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text"><b>망분리 규제 전면 해제 TF</b> 가동 예고 및 규제 완화 논의 본격화</div>
+  </div>
+  <div class="event-card" style="margin-bottom:16px;">
+    <div class="event-text">금융 AI 에이전트 기반 서비스 확산 (딥서치 등 핀테크 B2C 확장 추진)</div>
+  </div>
+
+  <div class="section-title">💥 핵심 인사이트</div>
+  <div class="insight-opportunity">
+    <div class="insight-title">기회 요인</div>
+    <div class="insight-content">금융권의 <b>AI 자체구축 내재화</b> 흐름이 가속화되며, 자체 IT 역량 확충 시 보안 경쟁력 및 AI 서비스 품질 제고 가능.<br><b>망분리 규제 완화</b> 논의 진전 시, 클라우드 기반 AI 보안 솔루션 도입 여건 개선 기대.</div>
+  </div>
+  <div class="insight-risk">
+    <div class="insight-title">위협/리스크 요인</div>
+    <div class="insight-content"><b>AI 기반 해킹</b>이 금융권 전반으로 동시다발 확산, 캐피탈사 비대면 시스템도 잠재 표적 가능성 존재.<br>정보보호 예산 증가에도 실제 침해 차단 역부족 사례 확인 → 현행 보안 체계 실효성 점검 필요.</div>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot short"></div>
+      <div class="tl-label short">단기</div>
+      <div class="tl-content short">해킹 대응·보안 점검</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot mid"></div>
+      <div class="tl-label mid">중기</div>
+      <div class="tl-content mid">AI 내재화·망분리 규제 변화 대응</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot long"></div>
+      <div class="tl-label long">장기</div>
+      <div class="tl-content long">해당 없음</div>
+    </div>
+  </div>
+
+  <div class="section-title">🏢 경쟁사 동향</div>
+  <div class="competitor-card">
+    <div class="competitor-content">신한라이프생명보험은 생성형 AI 에이전트 '리코(LICO)'를 종신·건강보험 12개 상품 및 전 영업 채널에 적용, 가입설계 시간을 기존 30분 이상에서 <b>40초 이내</b>로 약 98% 단축하는 버티컬 AI 도입 성과를 공개하며 금융권 AX 표준 선도 행보를 보임.<br>iM뱅크(DGB 계열)는 AI 음성 송금 서비스 'iM Zero 음성송금'을 출시, AI 기반 비대면 금융서비스 브랜드를 순차 확대하는 전략을 추진 중.</div>
+  </div>
+
+  <div class="section-title">🎯 영향도 분석</div>
+  <div class="impact-row">
+    <div class="impact-label short-label">단기 기회/리스크</div>
+    <div class="impact-content">금융권 <b>AI 해킹 연쇄 발생</b> 환경에서 비대면 여신·고객 시스템 취약점 점검 필요.<br><b>개인정보 유출</b> 사고 대응 프로세스(탐지→차단→신고) 실효성 재확인 검토 요.</div>
+  </div>
+  <div class="impact-row">
+    <div class="impact-label mid-label">중기 고려사항</div>
+    <div class="impact-content"><b>망분리 규제 완화 TF</b> 결과에 따른 클라우드 기반 AI 보안 도입 전략 사전 검토 필요.<br>금융권 AI 자체구축 내재화 흐름 대비, IT 인력 구성 및 <b>AI 역량 내재화</b> 로드맵 점검 요.</div>
+  </div>
+  <div class="impact-row" style="margin-bottom:16px;">
+    <div class="impact-label ai-label">AI 분석 제안</div>
+    <div class="impact-content">① 비대면 여신·고객 접점 시스템 대상 <b>AI 이상탐지 모니터링</b> 적용 범위 점검 및 금융보안원 연계 체계 확인.<br>② 딥서치 등 금융 AI 에이전트 플랫폼의 여신심사·기업분석 업무 적용 가능성 파일럿 검토.</div>
+  </div>
+
+  <div class="section-title">🔗 출처 기사</div>
+  <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며, 현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+  <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261130075951008?input=1195m" target="_blank">→ 거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출(종합)</a></div>
+  <div class="source-card"><a href="https://news.tf.co.kr/read/economy/2395106.htm" target="_blank">→ 거래소 이어 금투협도 해킹 표적…자본시장 보안 '비상'</a></div>
+  <div class="source-card"><a href="https://www.ytn.co.kr/_ln/0103_202611302328492988" target="_blank">→ 인터넷 우체국 해킹...73만 명 개인정보 유출</a></div>
+  <div class="source-card"><a href="https://www.fnnews.com/news/202611301925513324" target="_blank">→ [속보]우체국 개인정보 유출 총 73만건</a></div>
+  <div class="source-card"><a href="https://www.edaily.co.kr/News/Read?newsId=01334966645674256&mediaCodeNo=257" target="_blank">→ "AI는 사서 쓸수 없지"…금융권, 위탁운용에서 내재화로</a></div>
+  <div class="source-card"><a href="https://www.dt.co.kr/article/12098064?ref=naver" target="_blank">→ 금융권, 'AI 투자'에 1450억 쏟았다…IT인력 늘리고 외주 줄이고</a></div>
+  <div class="source-card"><a href="https://biz.heraldcorp.com/article/10954308?ref=naver" target="_blank">→ "정보 유출될라"…금융사 'AI 자체구축' 예산 46.6% 급증</a></div>
+  <div class="source-card"><a href="https://view.asiae.co.kr/article/2026113021482974856" target="_blank">→ 국내 금융사 클라우드·AI 투자 5000억원 넘겨…"AI에이전트·보안이 핵심"</a></div>
+  <div class="source-card"><a href="https://biz.chosun.com/policy/policy_sub/2026/12/01/4PG4CI3J5NAL7DYTVPAG332PQ4/" target="_blank">→ 최근 5년 정보보호 예산 평균 20억원씩 늘렸지만 해킹 뚫린 금융권</a></div>
+  <div class="source-card"><a href="https://www.kmib.co.kr/article/20261130501721" target="_blank">→ 방어 걸림돌 된 '망분리 딜레마'⋯ 화이트해커는 정통망법에 손발 묶여</a></div>
+  <div class="source-card"><a href="https://www.mt.co.kr/finance/2026/11/30/2026113016401080158" target="_blank">→ 신한금융 신한은행·베트남법인 이어 제주은행서도 해킹</a></div>
+  <div class="source-card"><a href="https://www.mk.co.kr/article/12221778" target="_blank">→ 신한라이프생명보험, 상품설계·특약 변경…보험 AX표준 세워</a></div>
+  <div class="source-card"><a href="https://www.nocutnews.co.kr/news/6614845" target="_blank">→ iM뱅크, AI 음성 송금 서비스 출시…이체 정보 말하면 입력</a></div>
+  <div class="source-card"><a href="https://www.mt.co.kr/future/2026/12/01/2026111801442473513" target="_blank">→ 글로벌 데이터 꿰어…전국민 'AI 금융코치' 만드는 이곳</a></div>
+  <div class="source-card"><a href="https://www.etnews.com/20261201000001" target="_blank">→ 국내 금융권 정보보호 예산 비중 10.2%…AI 투자는 '자체 구축' 집중</a></div>
+
+</div>
