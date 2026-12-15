@@ -1,0 +1,123 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;background:#F1EFE8;flex:1;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body"><b>금리 상승</b>과 경기 둔화 신호 병존 → 조달·여신 환경 변동성 점검 필요</div>
+  </div>
+
+  <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+  <div class="event-card">
+    <div class="event-text"><b>코픽스 3.74%</b>, 3개월 연속 상승</div>
+  </div>
+  <div class="event-card">
+    <div class="event-text">국고채 <b>2년·10년 금리 역전</b></div>
+  </div>
+  <div class="event-card" style="margin-bottom:16px;">
+    <div class="event-text"><b>소비자보호 실태평가</b> 결과 발표</div>
+  </div>
+
+  <div class="section-title">💥 핵심 인사이트</div>
+  <div class="insight-opportunity">
+    <div class="insight-title">기회 요인</div>
+    <div class="insight-content">장기금리 하락에 따른 조달 여건 변화 가능성. 시장금리 흐름과 <b>회사채</b> 여건 점검 필요</div>
+  </div>
+  <div class="insight-risk">
+    <div class="insight-title">위협/리스크 요인</div>
+    <div class="insight-content"><b>금리 상승</b>에 따른 차주 상환부담 확대 흐름. 경기 둔화 시 신용위험 전이 가능성 주시 필요</div>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot short"></div>
+      <div class="tl-label short">단기</div>
+      <div class="tl-content short">단기~중기</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot mid"></div>
+      <div class="tl-label mid">중기</div>
+      <div class="tl-content mid">단기~중기</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot long"></div>
+      <div class="tl-label long">장기</div>
+      <div class="tl-content long">해당 없음</div>
+    </div>
+  </div>
+
+  <div class="section-title">🏢 경쟁사 동향</div>
+  <div class="competitor-card">
+    <div class="competitor-content">현대캐피탈이 <b>2026년 금융소비자보호 실태평가</b>에서 ‘양호’ 등급 획득. 소비자보호 담당 법무인력 확보 등 총괄부서 역량 강화 사례 확인</div>
+  </div>
+
+  <div class="section-title">🎯 영향도 분석</div>
+  <div class="impact-row">
+    <div class="impact-label short"><b>단기 기회/리스크</b></div>
+    <div class="impact-content"><b>코픽스 상승</b>과 장단기 금리 역전 지속 여부 모니터링. 여신금리·채권시장 변동성 참고 필요</div>
+  </div>
+  <div class="impact-row">
+    <div class="impact-label mid"><b>중기 고려사항</b></div>
+    <div class="impact-content"><b>2027년</b> 통화긴축 경로와 경기 흐름 지속 확인. 소비자보호 내부통제 관련 업계 동향 참고 필요</div>
+  </div>
+  <div class="impact-row" style="margin-bottom:16px;">
+    <div class="impact-label ai"><b>AI 분석 제안</b></div>
+    <div class="impact-content">캐피탈채 스프레드와 <b>회사채 신용위험</b> 후속 확인. 금융소비자보호 평가 개선사례 비교 점검</div>
+  </div>
+
+  <div class="section-title">🔗 출처 기사</div>
+  <div class="source-note">아래 출처 기사는 제목이 아닌 본문 내용을 기준으로 검토했으며,
+현재 부서와 키워드에 실질적으로 관련된 내용만 선별·반영했습니다.</div>
+  <div class="source-card"><a href="https://www.segye.com/newsView/20261215516082?OutUrl=naver" target="_blank">→ SC은행·카카오페이證 등… 9곳 소비자보호 미흡 평가 [경제 레이더]</a></div>
+  <div class="source-card"><a href="https://www.kmib.co.kr/article/20261215501798" target="_blank">→ 한국 장·단기 금리역전, 경기 침체 시그널? “더 지켜봐야”</a></div>
+  <div class="source-card"><a href="https://www.hankyung.com/article/2026121512286" target="_blank">→ '악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]</a></div>
+  <div class="source-card"><a href="https://www.hani.co.kr/arti/economy/finance/1292106.html" target="_blank">→ 주담대 금리 최고 6% 중반까지 또 오른다</a></div>
+  <div class="source-card"><a href="https://www.edaily.co.kr/News/Read?newsId=03575206645678848&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank">→ “지금도 버거운데”…주담대 금리 또 오른다, 코픽스 석 달 연속 상승</a></div>
+</div>
