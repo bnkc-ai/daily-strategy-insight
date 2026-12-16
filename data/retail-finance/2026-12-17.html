@@ -1,1 +1,136 @@
-{"v":1,"iv":"t7Eh0EWuTAfs2Iip","ct":"MD12PQN7qeTygSZs695nnBpt1UP9Yn5T/kQVzsjIyNk2LTRm34fO+ScjXBXv8C8Sc7kywCV5uD08l93eg/Zz0xPb81kjzvi/P5rgQjevmnQ2wTlypgj3c3kzYoW6VgAbgX2HUU4qgjMx8Kr/+IeyuYvQqJrw9OyEb6FqJHHRekzvCI11Rt9WISdoLGm82xCMo1t8rGYTAdfZN2g/aaPNKv6JXLQTRD2dtS1uvQcSYYlw1asbijyjQwITNmt6hSCDT7cPqRMi+u6RZSSyENAFw9fLiSuvXJJcxe1B1rhYUbsqsljlciSxfsL3tmcNGheh8wYKEncZPINRUH0/z6jd8pKP6mdMueoKbO+27ZbRfR/Fo8r5rDl+PyCIWhUdbst84h8AXYmq78UoDWPetpPNOskhfytJKRr/X29YxXzakMTlobG9myBhCoPrU9H/ZvZw1XYCjmkbbA6YLApFeA/J/AoQ5+si1TwlPE7YNR46x5DD5SPgwSNcNVysOVf2Qd6PssRUrCnqcTJXAT+OueaQ7x4bLbgkCXHYyGSsF+mWSQXgVI4c29oMK52OvR3AMipXFjXZ0v5FTGspamKjAOjo6w3+9LICEN4db1b/ssij70DIVX5WifM+Lg=="}
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin:0 0 8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{border-radius:10px;overflow:hidden;margin-bottom:8px;display:flex;flex-direction:column;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">10월 말 은행 연체율 0.65%로 상승, 연말 가계대출 한도 축소·신용대출 금리 6%대</div>
+  </div>
+
+  <div class="section">
+    <h3 class="section-title">📌 무슨 일이 일어나고 있나</h3>
+    <div class="event-card">
+      <div class="event-text">금융감독원 집계에 따르면 2026년 10월 말 국내 은행의 원화대출 연체율은 0.65%. 중소법인 연체율은 1%를 넘었고, 개인사업자대출 연체율은 전월 대비 0.08%p 오른 0.82%이며 가계 신용대출 연체율도 동반 상승.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">우리은행은 가계대출 총량 관리를 위해 2026년 12월 15일부터 마이너스통장을 포함한 개인 신규 신용대출 한도를 기존 1억원에서 1,000만원으로 축소. 5대 은행의 올해 말까지 추가 가계대출 여력은 2조원 미만으로 보도.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">은행권 신용대출 금리는 1년 새 1%p 넘게 상승해 6%대. 한편 하나은행은 모기지보험 가입을 재개하고 일부 비대면 주택담보대출·대환대출 취급을 정상화.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">금융위원회는 2026년 12월 16일 서민·지역금융 공급 확대와 저축은행 레버리지 투자 규제 강화를 담은 상호저축은행법 개정안 등을 입법예고.</div>
+    </div>
+    <div class="event-card">
+      <div class="event-text">국내총생산(GDP) 대비 가계부채 비율은 2026년 3분기 말 80.4%로 하락. 반도체 특수를 제외하면 88% 수준이라는 분석 보도.</div>
+    </div>
+  </div>
+  <div class="section">
+    <h3 class="section-title">💥 핵심 인사이트</h3>
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">은행권 신용대출 한도 축소에 따른 개인 여신 수요 이동 가능성 살펴볼 여지.<br>서민·지역금융 공급 확대 제도 변화에 따른 중금리 시장 동향 참고 가능.</div>
+    </div>
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">연체율 상승과 신용대출 금리 6%대 진입에 따른 차주 상환 부담 확대 여부 확인 필요.<br>가계대출 총량 관리 기조에 따른 여신 규제 환경 변화 모니터링 필요.</div>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">연말 가계대출 총량 관리 관점에서 은행권 신용대출 한도 조정 현황 확인 필요.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">서민금융 공급 관점에서 상호저축은행법 개정안의 후속 절차 살펴볼 만함.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">해당 없음</div>
+      </div>
+    </div>
+  </div>
+  <div class="section">
+    <h3 class="section-title">🏢 경쟁사 동향</h3>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+  <div class="section">
+    <h3 class="section-title">🎯 영향도 분석</h3>
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">개인 여신 수요 관점에서 은행권 신용대출 한도 축소 확산 여부와 신청 수요 변화 확인 필요.<br>여신 건전성 관점에서 가계 신용대출·개인사업자대출 연체율 추이 모니터링 필요.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">상품 경쟁 환경 관점에서 연초 은행권 가계대출 취급 재개 흐름 살펴볼 만함.<br>서민금융 제도 관점에서 저축은행 관련 법령 개정 내용과 시행 일정 확인 필요.</div>
+    </div>
+    <div class="impact-row">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">수요 이동 분석 측면에서 업권별 가계대출 증감 공시의 월별 비교도 참고 가능.<br>금리 부담 분석 측면에서 신용대출 금리와 연체율의 시차 비교도 살펴볼 여지.</div>
+    </div>
+  </div>
+  <div class="section">
+    <h3 class="section-title">🔗 출처 기사</h3>
+    <div class="source-card"><a href="https://www.newsis.com/view/NISX20261216_0003911830" target="_blank">→ 10월 은행 대출 연체율 0.65%로 상승…중소법인 다시 1%대</a></div>
+    <div class="source-card"><a href="https://www.hankyung.com/article/202612149370i" target="_blank">→ 5대은행 가계대출 여력 1.8조뿐…연말 대출 문턱 여전</a></div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/PYH20261215086700013?input=1196m" target="_blank">→ 우리은행, 신규 신용대출 한도 1천만원으로</a></div>
+    <div class="source-card"><a href="https://www.fnnews.com/news/202612161402297472" target="_blank">→ ‘1억 빌리면 연이자 643만원’…신용대출 금리도 6%대</a></div>
+    <div class="source-card"><a href="https://www.mdtoday.co.kr/news/articleView.html?idxno=631355" target="_blank">→ 은행권, 연말 대출 빗장 푸는데…고금리에 실수요자 부담 여전</a></div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261215178800002?input=1195m" target="_blank">→ 저축은행 레버리지 투자 규제 강화…서민·지역금융 확대</a></div>
+    <div class="source-card"><a href="https://www.yna.co.kr/view/AKR20261212042200002?input=1195m" target="_blank">→ 가계부채 비율 80% 목표 조기 달성…반도체 특수 빼면 88%</a></div>
+  </div>
+</div>
