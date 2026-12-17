@@ -1,0 +1,300 @@
+<style>
+body {
+  background: #F5F4F0;
+  font-family: -apple-system, 'Malgun Gothic', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.wrap {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.section {
+  margin-bottom: 16px;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+.brief-card {
+  background: #E6F1FB;
+  border-left: 4px solid #185FA5;
+  border-radius: 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.brief-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #185FA5;
+  margin-bottom: 6px;
+}
+.brief-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #0C447C;
+  margin: 0;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.issue-list,
+.source-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.issue-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #E8E6DE;
+  box-sizing: border-box;
+}
+.issue-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.tag-region {
+  background: #EEEDFE;
+  color: #3C3489;
+}
+.tag-정치 {
+  background: #F3E8FF;
+  color: #6D28D9;
+}
+.tag-경제,
+.tag-산업 {
+  background: #DCFCE7;
+  color: #047857;
+}
+.tag-사회 {
+  background: #FAEEDA;
+  color: #854F0B;
+}
+.tag-재해 {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
+.tag-국제관계,
+.tag-외교 {
+  background: #E6F1FB;
+  color: #185FA5;
+}
+.tag-규제,
+.tag-정책 {
+  background: #FEF3C7;
+  color: #B45309;
+}
+.issue-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+  margin: 0;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.issue-text b,
+.note-content b,
+b {
+  color: #A32D2D;
+}
+.note-card {
+  background: #FEF3C7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-left: 3px solid #B45309;
+}
+.note-content {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #633806;
+  margin: 0;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.note-card.unconfirmed {
+  background: #F1EFE8;
+  border-left: none;
+}
+.note-card.unconfirmed .note-content {
+  color: #888780;
+}
+.source-note {
+  font-size: 11px;
+  color: #888780;
+  margin: 0 0 8px;
+  line-height: 1.5;
+  word-break: keep-all;
+}
+.source-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+.source-card a {
+  color: #185FA5;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.5;
+  display: block;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.source-card a:hover {
+  text-decoration: underline;
+}
+.source-card a:focus-visible {
+  outline: 2px solid #185FA5;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+@media (max-width: 480px) {
+  .brief-body {
+    font-size: 14px;
+  }
+  .issue-text,
+  .note-content {
+    font-size: 13px;
+  }
+  .source-card a {
+    font-size: 12px;
+  }
+}
+</style>
+
+<div class="wrap">
+
+  <section class="section">
+    <h3 class="section-title">🌏 오늘의 지역 요약</h3>
+    <div class="brief-card">
+      <span class="brief-label">TODAY BRIEF</span>
+      <p class="brief-body">EU가 키르기스스탄 소재 가상자산 플랫폼에 대한 제재 조치를 발표한 가운데, 카자흐스탄은 한국과 건설·인프라 투자 협력을 논의. 라오스는 한국 지방정부와 계절근로자 협력 확대를 협의.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">📌 주요 이슈</h3>
+
+    <ul class="issue-list">
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">키르기스스탄</span>
+        </div>
+        <p class="issue-text">EU 이사회가 2026년 12월 17일 러시아 제22차 제재 패키지를 채택하고 키르기스스탄 소재 가상자산 플랫폼에 국가 단위 제한 조치 도입. 금융 관련 조치의 공식 적용일은 미확정.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">베트남</span>
+        </div>
+        <p class="issue-text">EU가 러시아 관련 제재 대상에 베트남·카자흐스탄·우즈베키스탄 등 제3국 소재 법인을 포함. 러시아 금융기관 6곳에 자산 동결을 추가하고 제3국 일부 금융기관에 거래 금지 조치 발표.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+        </div>
+        <p class="issue-text">주한 카자흐스탄 대사관이 2026년 9월 정상회담을 계기로 191억 9,000만 달러 규모의 협력 문서 82건이 체결됐다고 설명. 카자흐스탄 정부는 2029년까지 인프라 분야에 약 137억 7,000만 달러 투자 계획 발표.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+        </div>
+        <p class="issue-text">법무법인 세종이 2026년 12월 15일 한국에서 카자흐스탄 투자 간담회를 개최. 양국 관계자들이 건설·물류·자원·IT 분야 협력과 한국 중소기업의 현지 진출 지원 방안 논의.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+        </div>
+        <p class="issue-text">전북특별자치도가 2026년 12월 카자흐스탄 알마티 지역에서 약 10ha 규모의 K-파크 조성 협력의향서를 체결. 현지 유통업체 iU Market과 한국 농식품 수입·유통 확대 방안 협의.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">라오스</span>
+        </div>
+        <p class="issue-text">라오스 노동사회복지부 대표단이 2026년 12월 16일 양주시를 방문해 계절근로자 협력 확대 논의. 양주시는 2026년 라오스 근로자 566명을 도입했으며 외국인등록·통장 개설 지원 제도 운영.</p>
+      </li>
+
+      <li class="issue-card" style="margin-bottom:16px;">
+        <div class="issue-tags">
+          <span class="tag tag-region">키르기스스탄</span>
+        </div>
+        <p class="issue-text">한국 국가유산청과 유네스코아태무형유산센터가 키르기스스탄에서 38억 원 규모의 전통공예 ODA 사업 완료. 비슈케크 등 3개 지역에 공예센터를 조성하고 2026년 12월 16일 공식 이양.</p>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">⚠️ 참고 시 유의점</h3>
+
+    <div class="note-card">
+      <p class="note-content">EU의 러시아 관련 제22차 제재 패키지에는 키르기스스탄 소재 가상자산 플랫폼과 베트남·카자흐스탄·우즈베키스탄 등 제3국 소재 법인에 대한 제한 조치가 포함됐습니다. 보도에 따르면 금융 관련 조치의 공식 적용일은 EU 이사회 발표에서 확인되지 않았습니다. 일부 현지 언론이 보도한 2027년 1월 7일 적용 여부도 공식적으로 확인되지 않은 상태입니다.</p>
+    </div>
+
+    <div class="note-card">
+      <p class="note-content">카자흐스탄의 191억 9,000만 달러 규모 경제협력 문서는 주한 카자흐스탄 대사관 관계자가 발표한 체결 규모이며, 실제 투자 집행 실적을 의미하지는 않습니다. 2029년까지의 인프라 투자 규모 역시 카자흐스탄 정부의 계획으로 보도됐습니다.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🔗 출처 기사</h3>
+
+    <p class="source-note">아래 출처 기사는 본문 내용을 기준으로 검토했으며,
+글로벌 담당 부서가 참고할 만한 내용만 선별·반영했습니다.</p>
+
+    <ul class="source-list">
+
+      <li class="source-card">
+        <a href="http://www.biztribune.co.kr/news/articleView.html?idxno=364657" target="_blank" rel="noopener noreferrer">→ [이슈+] EU, 가상자산 우회차단 수단 첫 국가 단위 발동...대상은 키르기스스탄</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://weekly.hankooki.com/news/articleView.html?idxno=7199380" target="_blank" rel="noopener noreferrer">→ 세종, 한-카자흐스탄 투자·경제협력 방안 논의</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://biz.chosun.com/topics/law_firm/2026/12/17/XAR6AHZGZREKPGMRFM6SVPX3IM/" target="_blank" rel="noopener noreferrer">→ 법무법인 세종, 카자흐스탄 투자 간담회 마쳐… 건설·디지털 협력 논의</a>
+      </li>
+
+      <li class="source-card">
+        <a href="http://www.jjn.co.kr/news/articleView.html?idxno=1060471" target="_blank" rel="noopener noreferrer">→ 도-카자흐스탄 교류협력 폭 넓혀</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.newsis.com/view/NISX20261217_0003913294" target="_blank" rel="noopener noreferrer">→ 양주시, 라오스근로자 '이탈 0명'…인력 확대 논의</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.newsis.com/view/NISX20261217_0003913338" target="_blank" rel="noopener noreferrer">→ 韓, 키르기즈공화국 전통공예 전승 지원</a>
+      </li>
+
+    </ul>
+  </section>
+
+</div>
