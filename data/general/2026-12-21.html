@@ -1,0 +1,399 @@
+<style>
+body {
+  background: #F5F4F0;
+  font-family: -apple-system, 'Malgun Gothic', sans-serif;
+  color: #2C2C2A;
+  margin: 0;
+}
+.wrap {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.section {
+  margin-bottom: 16px;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin: 0 0 8px;
+}
+.summary-card {
+  background: #FCEBEB;
+  border-left: 4px solid #A32D2D;
+  border-radius: 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.summary-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #A32D2D;
+  margin-bottom: 6px;
+}
+.summary-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #501313;
+}
+.event-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  border-left: 3px solid #888780;
+  margin-bottom: 8px;
+}
+.event-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+}
+.event-text b {
+  color: #A32D2D;
+}
+.insight-opportunity {
+  background: #E1F5EE;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+.insight-risk {
+  background: #FCEBEB;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+.insight-title {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.insight-opportunity .insight-title {
+  color: #0F6E56;
+}
+.insight-risk .insight-title {
+  color: #A32D2D;
+}
+.insight-content {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+}
+.insight-risk b {
+  color: #A32D2D;
+}
+.timeline {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: #D3D1C7;
+}
+.tl-item {
+  position: relative;
+  margin-bottom: 12px;
+}
+.tl-item:last-child {
+  margin-bottom: 0;
+}
+.tl-dot {
+  position: absolute;
+  left: -20px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+.tl-dot.short {
+  background: #A32D2D;
+}
+.tl-dot.mid {
+  background: #BA7517;
+}
+.tl-dot.long {
+  background: #185FA5;
+}
+.tl-label {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.tl-label.short {
+  color: #A32D2D;
+}
+.tl-label.mid {
+  color: #BA7517;
+}
+.tl-label.long {
+  color: #185FA5;
+}
+.tl-content {
+  font-size: 12px !important;
+  line-height: 1.5;
+  border-radius: 8px !important;
+  padding: 8px 10px !important;
+}
+.tl-content.short {
+  background: #FCEBEB !important;
+  color: #501313 !important;
+}
+.tl-content.mid {
+  background: #FAEEDA !important;
+  color: #633806 !important;
+}
+.tl-content.long {
+  background: #E6F1FB !important;
+  color: #0C447C !important;
+}
+.competitor-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+}
+.competitor-content {
+  font-size: 13px;
+  color: #444441;
+  line-height: 1.6;
+}
+.competitor-content b {
+  color: #A32D2D;
+}
+.impact-row {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.impact-label {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+}
+.impact-label.short {
+  background: #FAEEDA;
+  color: #854F0B;
+}
+.impact-label.mid {
+  background: #E6F1FB;
+  color: #0C447C;
+}
+.impact-label.ai {
+  background: #EEEDFE;
+  color: #3C3489;
+}
+.impact-content {
+  background: #F1EFE8;
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+}
+.impact-content b {
+  color: #A32D2D;
+}
+.impact-content ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.impact-content li {
+  margin-bottom: 6px;
+}
+.impact-content li:last-child {
+  margin-bottom: 0;
+}
+.source-note {
+  font-size: 11px;
+  color: #888780;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.source-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+.source-card a {
+  color: #185FA5;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.source-card a:hover {
+  text-decoration: underline;
+}
+@media (min-width: 600px) {
+  .impact-row {
+    flex-direction: row;
+  }
+  .impact-label {
+    width: 90px;
+    min-width: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 8px 4px;
+    word-break: keep-all;
+  }
+}
+</style>
+
+<div class="wrap">
+
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">대부업체 대출채권 중복담보 의혹으로 캐피탈·저축은행 담보 현황 점검이 이어지고, 한은의 긴축 기조 유지 시사로 조달금리 변동성 점검 필요</div>
+  </div>
+
+  <section class="section">
+    <h3 class="section-title">📌 무슨 일이 일어나고 있나</h3>
+
+    <div class="event-card">
+      <div class="event-text">
+        <b>대부업체 중복담보 의혹과 캐피탈업계 실태 파악:</b> 2026년 12월 20일 보도에 따르면 '서민금융 우수 대부업자'인 테크메이트코리아대부와 유미캐피탈대부의 대출채권 중복담보 의혹이 제기되면서 저축은행·캐피탈업계가 담보 현황을 확인 중이며, 금융감독원 현장검사가 진행 중이라는 내용도 포함. 이번 사태가 대부업권 전반의 자금조달 위축으로 번질 수 있다는 우려와 함께 건전성 기준 마련 목소리도 제기. 한 금융권 관계자는 20~30년간 이어져 온 대출채권 담보 거래의 신뢰가 깨졌다는 점을 언급.
+      </div>
+    </div>
+
+    <div class="event-card">
+      <div class="event-text">
+        <b>한국은행의 긴축 기조 유지 시사:</b> 한국은행은 2026년 12월 20일 「정책시계를 고려한 인플레이션 안정화 경로 점검」 보고서를 발표. 2021~2024년 고물가 국면에서 주요 선진국보다 4~11개월 앞서 기준금리를 올렸고 최종금리 연 3.5%로 기대인플레이션과 물가 정점을 낮게 관리했다고 평가. 현재는 국제유가 상승과 반도체 가격 급등에 따른 공급 충격이 겹쳐 있어, 긴축 기조를 이어갈 경우 물가상승률이 올해 2분기부터 2%를 웃돌다 약 10분기에 걸쳐 2028년 하반기 목표 수준으로 수렴할 것으로 전망. 한은 관계자는 추가 인상 논의가 아니라 물가 상방 리스크에 대한 경계를 당부하는 취지라고 설명.
+      </div>
+    </div>
+
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">
+        <b>금융지주계 캐피탈사 CEO 대부분 연임:</b> 금융지주계 자회사 CEO 인사에서 신한캐피탈을 제외한 캐피탈사 대표가 모두 연임. 빈중일 KB캐피탈 대표, 기동호 우리금융캐피탈 대표, 김용석 하나캐피탈 대표가 연임했고 신한캐피탈은 정근수 대표가 신규 선임. 연임·선임된 대표 대부분이 은행의 기업투자금융(CIB·GIB)이나 여신 부문 출신이며, 하나금융 그룹임원추천위원회는 자산 포트폴리오 재편과 리스크관리체계 고도화를 연임 배경으로 제시.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">💥 핵심 인사이트</h3>
+
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">
+        대출채권 담보 거래에서 중복담보 여부를 확인하는 절차와 담보 관리 체계를 점검하는 계기로 참고 가능.<br><br>
+        한은의 물가 경로 전망을 바탕으로 금리 시나리오별 자금조달 구조 검토 여지.
+      </div>
+    </div>
+
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">
+        대부업권 자금조달 위축 우려가 저축은행·캐피탈 등 거래 상대방의 자금 공급 여건에 미치는 영향 모니터링 필요.<br><br>
+        긴축 기조 장기화 시 여전채 발행금리와 조달비용 변동 가능성 확인 필요.
+      </div>
+    </div>
+
+    <div class="section-title"><b>영향 시점</b></div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">
+          금융감독원 현장검사 진행과 업권별 담보 현황 확인 결과에 따른 대부업·여전업권 자금 공급 분위기 변화 확인 필요.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">
+          한은이 제시한 올해 2분기 이후 물가상승률 경로와 기준금리 방향이 여전채 발행금리에 미치는 영향 살펴볼 만함.
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">
+          물가가 2028년 하반기 목표 수준으로 수렴한다는 한은 전망을 중장기 조달계획 수립 시 참고 가능.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🏢 경쟁사 동향</h3>
+
+    <div class="competitor-card">
+      <div class="competitor-content">
+        KB캐피탈은 빈중일 대표가, 우리금융캐피탈은 기동호 대표가 연임했고 하나캐피탈은 김용석 대표가 연임했으며, 신한캐피탈은 정근수 대표가 신규 선임되었습니다. 기사는 금융지주계 캐피탈사 대표 대부분이 은행의 기업투자금융 또는 여신 부문 출신이라는 점을 짚었습니다.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🎯 영향도 분석</h3>
+
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">
+        <ul>
+          <li>담보 관리 관점에서 보유 대출채권의 담보 설정 현황과 중복 여부 확인 절차 점검 필요.</li>
+          <li>조달 관점에서 금감원 검사 진행에 따른 저축은행·대부업권 자금 공급 여건 변화 모니터링 필요.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">
+        <ul>
+          <li>금리 관점에서 한은의 긴축 기조 유지 시사에 따른 여전채 만기별 발행금리와 차환 여건 확인 필요.</li>
+          <li>업권 동향 관점에서 대부업권 건전성 기준 논의가 여전업권 여신 관리에 미칠 영향 살펴볼 여지.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">
+        <ul>
+          <li>담보 관리 측면에서 대출채권 식별 정보를 기준으로 중복 설정 여부를 점검하는 데이터 대조 방식 참고 가능.</li>
+          <li>조달 분석 측면에서 금리 경로 시나리오별 여전채 발행금리와 조달비용 변화를 비교하는 분석 살펴볼 만함.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🔗 출처 기사</h3>
+
+    <div class="source-card">
+      <a href="https://www.yna.co.kr/view/AKR20261220047400002?input=1195m" target="_blank" rel="noopener noreferrer">→ '우수 대부업자' 중복담보 의혹…캐피탈업계도 실태 파악</a>
+    </div>
+
+    <div class="source-card">
+      <a href="https://biz.sbs.co.kr/article_hub/20000353964?division=NAVER" target="_blank" rel="noopener noreferrer">→ 대부업체 중복담보 의혹에 캐피탈업계도 실태조사</a>
+    </div>
+
+    <div class="source-card">
+      <a href="https://www.sedaily.com/article/20128829?ref=naver" target="_blank" rel="noopener noreferrer">→ 한은, 과거 3.5% 최종금리 효과 강조…긴축 길어지나</a>
+    </div>
+
+    <div class="source-card">
+      <a href="https://www.fntimes.com/html/view.php?ud=202612182309594458dd55077bc2_18" target="_blank" rel="noopener noreferrer">→ 캐피탈사 IB맨 약진…KB 빈중일·우리금융 기동호 ‘연임’</a>
+    </div>
+  </section>
+
+</div>
