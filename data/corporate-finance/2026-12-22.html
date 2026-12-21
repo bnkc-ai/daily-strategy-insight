@@ -1,0 +1,176 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;color:#2C2C2A;}
+.wrap{max-width:100%;margin:0;padding:0;box-sizing:border-box;}
+.wrap *{box-sizing:border-box;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;overflow-wrap:break-word;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;color:#0F6E56;margin-bottom:4px;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;overflow-wrap:break-word;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;overflow-wrap:break-word;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;overflow-wrap:break-word;}
+.competitor-content p{margin:0 0 12px;}
+.competitor-content p:last-child{margin-bottom:0;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;margin-bottom:8px;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;overflow-wrap:break-word;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;overflow-wrap:break-word;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+.source-card a:hover{text-decoration:underline;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+@media(max-width:599px){
+.event-card,.insight-opportunity,.insight-risk,.competitor-card,.source-card{max-width:100%;}
+}
+</style>
+<div class="wrap">
+
+<div class="summary-card">
+<div class="summary-label">🔥 핵심 한줄 요약</div>
+<div class="summary-body">대동 회생 신청으로 금융권 익스포저 1조660억원 부실 우려…계열사 연대보증·정책금융 위험 확산</div>
+</div>
+
+<div class="section">
+<div class="section-title">📌 무슨 일이 일어나고 있나</div>
+
+<div class="event-card">
+<div class="event-text"><b>대동 회생 신청과 금융권 위험노출 확대:</b> 농기계 제조업체 대동이 2026년 12월 18일 기업회생절차를 신청하면서 계열사와 금융기관으로 유동성 위험이 확산되고 있음. 나이스신용평가에 따르면 대동 계열의 금융권 등 전체 익스포저는 1조660억원이며, 이 중 은행권이 7680억원(72%)을 차지함. 9월 말 연결 기준 차입금은 약 1조660억원, 현금성자산은 약 557억원으로 집계됨.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>정책금융·캐피탈사 채권 회수 불확실성:</b> 대동의 정책금융 관련 자금은 산업은행 운영자금 대출 715억원, 수출입은행 수출성장자금 대출 400억원, 신용보증기금 신용보강 P-CBO 편입 사모사채 900억원 등 총 2015억원임. 대동기어는 모회사 대동의 회생 신청에 따른 연대보증 및 교차부도 약정으로 사모사채 280억원의 원리금을 지급하지 못했다고 공시함. IBK캐피탈은 관련 사모사채와 전환사채 투자에 참여했으며, 신한캐피탈 대출 50억원도 기한이익상실 대상에 포함됨. 대동기어는 채권자와 대응 방향을 협의할 예정임.</div>
+</div>
+
+<div class="event-card" style="margin-bottom:16px;">
+<div class="event-text"><b>기업 신용등급 및 PF 자금공급 변화:</b> 나이스신용평가와 한국신용평가는 SK이노베이션의 SK인천석유화학 지분 50% 매각 결정에 따라 해당 기업을 신용등급 하향검토 대상으로 지정함. 현재 무보증사채 신용등급은 A+이며, 거래 종결 예정일은 2027년 3월 31일임. 한편 코람코자산신탁은 LH와 추진하는 정책형 개발앵커리츠를 통해 서울 마포구 상수동 주택개발사업에 300억원을 투자한다고 발표함. 투자금은 기존 브릿지론 금융구조 개선에 활용되며, 2027년 1분기 본PF 전환과 착공을 추진할 계획임.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">💥 핵심 인사이트</div>
+
+<div class="insight-opportunity">
+<div class="insight-title"><b>기회 요인</b></div>
+<div class="insight-content">정책형 개발앵커리츠의 브릿지론 자금공급 사례를 통해 초기 자금조달에 어려움을 겪는 부동산 개발사업의 금융구조 개선 방식 참고 가능.<br><br>우리은행이 기업여신 37개 절차 중 23개에 AI를 적용하고 상담부터 대출 실행까지의 소요 기간을 평균 10영업일에서 6영업일로 단축할 것으로 전망한 사례를 통해 기업금융 심사·운영 효율화 방향 살펴볼 여지.</div>
+</div>
+
+<div class="insight-risk">
+<div class="insight-title"><b>위협/리스크 요인</b></div>
+<div class="insight-content">대동 계열 사례에서 확인된 연대보증, 교차부도, 매출채권 환매의무를 고려해 기업집단 단위 신용위험 전이 가능성 확인 필요.<br><br>SK인천석유화학의 공동경영 전환에 따른 계열 지원 가능성 약화 사례를 고려해 대기업 계열사 여신의 외부 신용보강 효과와 자체 상환능력 구분 모니터링 필요.</div>
+</div>
+
+<div class="section-title"><b>영향 시점</b></div>
+<div class="timeline">
+<div class="tl-item">
+<div class="tl-dot short"></div>
+<div class="tl-label short">단기</div>
+<div class="tl-content short">기업회생 및 채권관리 관점에서 2026년 12월 28일 예정된 대동의 법원 자율구조조정(ARS) 승인 여부와 채권단 협의 결과 확인 필요.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot mid"></div>
+<div class="tl-label mid">중기</div>
+<div class="tl-content mid">기업 신용평가 관점에서 2027년 3월 31일 예정된 SK인천석유화학 지분 거래 종결 및 신용등급 조정 여부 모니터링 필요.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot long"></div>
+<div class="tl-label long">장기</div>
+<div class="tl-content long">기업여신 업무 디지털화 측면에서 우리은행의 2027년 2분기까지 AI 에이전트 100개 이상 추가 적용 계획과 운영 성과 살펴볼 만함.</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🏢 경쟁사 동향</div>
+<div class="competitor-card">
+<div class="competitor-content">
+<p>IBK캐피탈은 대동기어가 발행한 사모사채 280억원 중 OSB저축은행과 합산해 80억원을 인수했으며, 대동기어 전환사채(CB) 100억원의 투자자에도 포함된 것으로 보도됐습니다.</p>
+<p>신한캐피탈의 대동기어 대출 50억원은 모회사 대동의 회생 신청에 따른 기한이익상실 대상에 포함됐으며, 관련 채권의 상환 부담이 발생한 것으로 보도됐습니다.</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🎯 영향도 분석</div>
+
+<div class="impact-row">
+<div class="impact-label short"><b>단기 기회/리스크</b></div>
+<div class="impact-content">• 기업집단 여신관리 관점에서 모회사 회생 신청에 따른 계열사 기한이익상실 조항, 연대보증 범위 및 채권자 협의 진행 상황 확인 필요.<br><br>• 정책금융 연계 채권관리 관점에서 신용보증기금 P-CBO의 보증 범위와 기업회생 진행 시 보증기관의 상환 부담 발생 조건 모니터링 필요.</div>
+</div>
+
+<div class="impact-row">
+<div class="impact-label mid"><b>중기 고려사항</b></div>
+<div class="impact-content">• 부동산 PF 금융구조 관점에서 개발앵커리츠 지원 사업장의 인허가 진행, 본PF 전환 조건 및 기존 브릿지론 회수 구조 확인 필요.<br><br>• 기업 신용평가 관점에서 대기업 계열사 지분구조 변경 이후 신용평가사의 계열 지원 가능성 반영 기준과 등급 조정 사례 살펴볼 만함.</div>
+</div>
+
+<div class="impact-row" style="margin-bottom:16px;">
+<div class="impact-label ai"><b>AI 분석 제안</b></div>
+<div class="impact-content">• 기업여신 심사 자동화 측면에서 우리은행의 AI 활용 절차별 업무시간 단축 실적과 최종 승인 통제체계 운영 방식도 참고 가능.<br><br>• 기업 운전자금 조달 측면에서 지슨의 30억원 소액공모 유상증자 결정 사례를 활용한 수주 대응 자재 구매자금과 자기자본 조달 방식의 연계성도 살펴볼 여지.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🔗 출처 기사</div>
+
+<div class="source-card">
+<a href="https://www.fnnews.com/news/202612211809383883" target="_blank" rel="noopener noreferrer">→ '대동發 부실' 불똥 튄 정책금융기관… 산은·수은·신보 익스포저 2000억</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.hankyung.com/article/2026122135671" target="_blank" rel="noopener noreferrer">→ 대동 자회사 대동기어도 법정관리 위기</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.mk.co.kr/article/12239412" target="_blank" rel="noopener noreferrer">→ ‘농슬라’ 대동 회생에…카카오모빌리티·사모펀드·산은도 불똥</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.bloter.net/news/articleView.html?idxno=682017" target="_blank" rel="noopener noreferrer">→ SK인천석화, 지분 매각에 사라진 'SK 프리미엄'…신용등급 타격 우려</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.sedaily.com/article/20129131?ref=naver" target="_blank" rel="noopener noreferrer">→ 코람코, 마포 상수동 주택개발사업에 300억…‘PF 마중물 개발앵커리츠’ 첫 투자</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.ziksir.com/news/articleView.html?idxno=157862" target="_blank" rel="noopener noreferrer">→ 우리은행, AI 중심으로 업무 대전환…기업금융 경쟁력 높인다</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.newsis.com/view/NISX20261221_0003918116" target="_blank" rel="noopener noreferrer">→ 지슨, 30억 규모 유증…'이그잼케어' 양산 자금 목적</a>
+</div>
+
+</div>
+</div>
