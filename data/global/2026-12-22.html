@@ -1,0 +1,343 @@
+<style>
+body {
+  background: #F5F4F0;
+  font-family: -apple-system, 'Malgun Gothic', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.wrap {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.wrap * {
+  box-sizing: border-box;
+}
+.section {
+  margin-bottom: 16px;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+}
+.brief-card {
+  background: #E6F1FB;
+  border-left: 4px solid #185FA5;
+  border-radius: 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.brief-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #185FA5;
+  margin-bottom: 6px;
+  letter-spacing: 0.4px;
+}
+.brief-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #0C447C;
+  margin: 0;
+}
+.issue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.issue-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #E8E6DE;
+  overflow-wrap: break-word;
+}
+.issue-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.tag-region {
+  background: #EEEDFE;
+  color: #3C3489;
+}
+.tag-정치 {
+  background: #F3E8FF;
+  color: #6D28D9;
+}
+.tag-경제,
+.tag-산업 {
+  background: #DCFCE7;
+  color: #047857;
+}
+.tag-사회 {
+  background: #FAEEDA;
+  color: #854F0B;
+}
+.tag-재해 {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
+.tag-국제관계,
+.tag-외교 {
+  background: #E6F1FB;
+  color: #185FA5;
+}
+.tag-규제,
+.tag-정책 {
+  background: #FEF3C7;
+  color: #B45309;
+}
+.issue-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+}
+.issue-text p {
+  margin: 0 0 10px 0;
+}
+.issue-text p:last-child {
+  margin-bottom: 0;
+}
+.issue-text b {
+  color: #A32D2D;
+}
+.note-card {
+  background: #FEF3C7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-left: 3px solid #B45309;
+}
+.note-content {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #633806;
+}
+.note-content p {
+  margin: 0;
+}
+.note-content b {
+  color: #A32D2D;
+}
+.note-card.unconfirmed {
+  background: #F1EFE8;
+  border-left: none;
+}
+.note-card.unconfirmed .note-content {
+  color: #888780;
+}
+.source-note {
+  font-size: 11px;
+  color: #888780;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.source-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.source-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+.source-card a {
+  color: #185FA5;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.5;
+  display: block;
+}
+.source-card a:hover {
+  text-decoration: underline;
+}
+.source-card a:focus-visible {
+  outline: 2px solid #185FA5;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.wrap b {
+  color: #A32D2D;
+}
+@media (max-width: 480px) {
+  .brief-card {
+    padding: 14px 16px;
+  }
+  .brief-body {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .issue-card {
+    padding: 12px 14px;
+  }
+  .issue-text {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .note-card {
+    padding: 10px 14px;
+  }
+  .source-card {
+    padding: 10px 14px;
+  }
+}
+</style>
+
+<div class="wrap">
+
+  <section class="section">
+    <h3 class="section-title">🌏 오늘의 지역 요약</h3>
+    <div class="brief-card">
+      <span class="brief-label">TODAY BRIEF</span>
+      <p class="brief-body">키르기스스탄에서는 그래피가 150만 달러 규모의 공급계약을 체결하고 중앙아시아 생산거점 구축에 나섰다. 카자흐스탄·우즈베키스탄으로 유통망 확대를 추진하는 가운데, 라오스는 한국 지방자치단체와 계절근로자 도입 협약을 체결했다.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">📌 주요 이슈</h3>
+
+    <ul class="issue-list">
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">키르기스스탄</span>
+        </div>
+        <div class="issue-text">
+          <p>국내 의료기기 기업 그래피는 2026년 12월 21일 키르기스스탄 잔나트클리닉과 3D프린팅 기반 형상기억 투명교정장치(SMA) 생산·공급을 위한 5년 장기계약을 체결하고 약 150만 달러의 신규 수주를 확보했다고 밝혔다. 신규 계약 규모는 기존 연간 거래액 20만~30만 달러의 5~7.5배 수준이며, 기존 출고 물량 50만 달러를 포함한 누적 규모는 약 200만 달러다. 그래피는 신규 수주 물량을 2026년 12월 중 출고할 예정이다.</p>
+          <p>키르기스스탄 잔나트클리닉은 수도 비슈케크에 건설 중인 6층 건물에 SMA 생산시설을 설치할 계획이다. 해당 건물의 완공 목표는 2027년 2~3월이다. 잔나트클리닉은 생산시설을 기반으로 키르기스스탄·카자흐스탄·우즈베키스탄 3개국의 생산과 유통을 담당할 예정이다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+        </div>
+        <div class="issue-text">
+          <p>그래피는 카자흐스탄의 SMA 유통 창구를 키르기스스탄 잔나트클리닉으로 일원화하고, 알마티를 비롯한 주요 도시의 치과 의료기관으로 공급망을 확대할 계획이다. 양사는 2027년 9월 카자흐스탄 알마티에서 개최되는 중앙아시아 치과전시회(CADEX)에 참가하고, 아스타나에서 현지 치과의사를 대상으로 임상 교육을 실시할 예정이다.</p>
+          <p>카자흐스탄 국가통계국에 따르면 2025년 현지 치과 진료기관의 경상수입은 2,103억 텡게(약 4억 달러)로, 2024년 대비 8.5% 증가했다. 이는 중앙아시아 의료서비스 시장의 업계 동향을 보여주는 지표다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">우즈베키스탄</span>
+        </div>
+        <div class="issue-text">
+          <p>그래피는 키르기스스탄 잔나트클리닉과의 생산·유통 협력을 우즈베키스탄으로 확대할 계획이다. 그래피가 진출을 추진하는 우즈베키스탄의 2026년 초 인구는 약 3,824만 명이며, 현지 보건부에 따르면 치과 진단 및 치료의 약 91%를 민간 의료기관이 담당하고 있다. 그래피는 키르기스스탄 비슈케크 생산거점을 통해 우즈베키스탄 현지 치과 의료기관에 맞춤형 SMA를 공급하는 체계를 구축할 방침이다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">라오스</span>
+        </div>
+        <div class="issue-text">
+          <p>경기 오산시는 2026년 12월 17일 라오스 노동사회복지부와 외국인 계절근로자 도입을 위한 업무협약(MOU)을 체결했다. 이번 협약은 한국 농촌의 고령화와 인구 감소에 따른 농번기 인력 부족 및 인건비 부담을 완화하기 위해 추진됐다.</p>
+          <p>오산시는 향후 지역 농가의 계절근로자 수요를 조사하고 관계기관 협의를 거쳐 라오스 인력을 필요한 농가에 배치할 계획이다. 외국인 계절근로자 제도는 한국 법무부가 운영하는 제도로, 농어촌의 단기 인력 수요에 대응하기 위한 합법적 고용 방식이다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">미얀마</span>
+        </div>
+        <div class="issue-text">
+          <p>경남정보대학교는 2026년 12월 15일 미얀마 양곤에서 유학박람회를 개최하고 현지 교육기관 21곳과 업무협약을 체결했다. 행사에는 미얀마 교육기관 관계자와 유학 희망 학생 등 약 150명이 참석했다.</p>
+          <p>경남정보대학교는 한국어 교육과 학위과정, 취업 및 정착을 연계하는 유학 프로그램을 소개했다. 특히 전문기술인력 육성을 위한 K-CORE 비자 프로그램과 요양보호사 과정 등 한국 취업과 연계된 교육과정에 관심이 집중됐다고 밝혔다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">캄보디아</span>
+        </div>
+        <div class="issue-text">
+          <p>GC녹십자의료재단은 2026년 12월 10일 고려대학교 컨소시엄과 함께 중·저소득국의 항생제 내성 및 항생제 사용 관리를 주제로 국제 웨비나를 개최했다. 행사에는 약 99명의 국내외 보건의료 관계자가 참석했으며, 캄보디아·베트남·가나의 감염병 전문가들이 자국의 항생제 내성 현황과 대응 사례를 발표했다.</p>
+          <p>GC녹십자의료재단이 참여한 국제 보건의료 협력은 2025~2027년 추진되는 이종욱 펠로우십 감염병 전문가과정과 연계돼 있다. 해당 과정에는 아시아·아프리카 10개국의 감염병 전문가 66명이 참여했다.</p>
+        </div>
+      </li>
+
+      <li class="issue-card" style="margin-bottom:16px;">
+        <div class="issue-tags">
+          <span class="tag tag-region">키르기스스탄</span>
+        </div>
+        <div class="issue-text">
+          <p>동의과학대학교는 2026년 12월 16일 부산에서 인도·키르기스스탄·인도네시아 대학 관계자 등 약 60명이 참석한 국제교육 협력 행사를 개최했다. 동의과학대학교는 키르기스스탄에서 추진 중인 DIT기술교육원을 활용해 현지 한국어·전문기술교육과 부산 유학, 산업체 취업을 연계하는 교육협력 모델을 구축할 계획이다.</p>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">⚠️ 참고 시 유의점</h3>
+
+    <div class="note-card">
+      <div class="note-content">
+        <p>키르기스스탄 그래피·잔나트클리닉의 SMA 생산거점은 구축 예정 단계로, 생산시설이 들어설 건물의 완공 목표는 2027년 2~3월이다. 우즈베키스탄 공급망 확대와 카자흐스탄 유통망 일원화 역시 추진 계획으로 발표된 사항이다.</p>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <div class="note-content">
+        <p>라오스 계절근로자 도입 협약은 인력 배치가 완료된 것이 아니라 도입을 위한 업무협약 단계다. 실제 근로자 배치는 오산시의 농가 수요 조사와 관계기관 협의 등 후속 절차를 거쳐 진행될 예정이다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🔗 출처 기사</h3>
+
+    <ul class="source-list">
+
+      <li class="source-card">
+        <a href="https://www.rapportian.com/news/articleView.html?idxno=243915" target="_blank" rel="noopener noreferrer">→ 그래피, 키르기스스탄에 투명교정장치 생산 허브 구축 추진</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.etnews.com/20261221000368" target="_blank" rel="noopener noreferrer">→ 그래피, 중앙아시아 투명교정장치 생산거점 구축…150만달러 수주</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.yna.co.kr/view/AKR20261221101900061?input=1195m" target="_blank" rel="noopener noreferrer">→ 오산시, 라오스와 '외국인 계절근로자 도입' 업무협약</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.busan.com/view/busan/view.php?code=2026122114403481650" target="_blank" rel="noopener noreferrer">→ 경남정보대, 미얀마 양곤서 유학박람회 개최… 150여 명 참석</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150345.html" target="_blank" rel="noopener noreferrer">→ 베트남·캄보디아·가나에 韓 항생제 내성 관리 경험 공유 … GC녹십자의료재단, 국제협력 확대</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.busan.com/view/busan/view.php?code=2026122114005298990" target="_blank" rel="noopener noreferrer">→ 동의과학대, ‘Global Conference’ 개최</a>
+      </li>
+
+    </ul>
+  </section>
+
+</div>
