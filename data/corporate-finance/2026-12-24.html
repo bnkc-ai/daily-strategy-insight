@@ -1,0 +1,204 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;color:#2C2C2A;}
+.wrap{max-width:100%;margin:0;padding:0;box-sizing:border-box;}
+.wrap *{box-sizing:border-box;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;overflow-wrap:break-word;word-break:keep-all;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;color:#0F6E56;margin-bottom:4px;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;overflow-wrap:break-word;word-break:keep-all;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;overflow-wrap:break-word;word-break:keep-all;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;word-break:keep-all;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;margin-bottom:8px;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;word-break:keep-all;}
+.impact-content b{color:#A32D2D;}
+.impact-content ul{margin:0;padding-left:18px;}
+.impact-content li{margin-bottom:8px;}
+.impact-content li:last-child{margin-bottom:0;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;overflow-wrap:anywhere;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;}
+.source-card a:hover{text-decoration:underline;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+
+<div class="summary-card">
+<div class="summary-label">🔥 핵심 한줄 요약</div>
+<div class="summary-body">국회, 기업 워크아웃 제도 2030년 말까지 연장 의결…부실징후기업 308곳으로 전년 대비 39.4% 증가</div>
+</div>
+
+<div class="section">
+<div class="section-title">📌 무슨 일이 일어나고 있나</div>
+
+<div class="event-card">
+<div class="event-text"><b>기업구조조정촉진법 연장 의결:</b> 국회는 2026년 12월 23일 기업구조조정촉진법(기촉법) 개정안을 통과시킴. 기존 기업 신용위험평가와 워크아웃 제도를 유지하면서 법의 유효기간을 2030년 12월 31일까지 연장하는 내용. 금융위원회는 정부 이송과 국무회의 등 후속 절차를 거쳐 공포 즉시 시행할 예정이라고 밝힘.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>부실징후기업 증가:</b> 금융감독원의 2026년 정기 신용위험평가에서 부실징후기업은 308곳으로 전년 221곳 대비 39.4% 증가해 2009년 이후 최대 규모 기록. 중소기업은 272곳으로 전체의 88.3%를 차지. 워크아웃 등을 추진할 수 있는 C등급은 122곳, 정상화 가능성이 낮은 D등급은 186곳으로 집계. 2026년 9월 말 기준 해당 기업에 대한 은행권 신용공여는 3조7000억원.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>부동산 PF 위험의 지역별 차이:</b> 한국은행의 2026년 하반기 금융안정보고서에 따르면 6월 말 금융권 부동산 PF 익스포저는 168조8000억원으로 2023년 말 대비 27.0% 감소. 그러나 비수도권 PF 대출 연체율은 4.3%로 수도권 2.3%보다 높음. 향후 1년 내 부실 가능성이 큰 고위험 사업장 익스포저 비중도 비수도권 27.3%, 수도권 10.4%로 차이 발생. 6월 말 PF 채무보증 규모는 29조3000억원이며, 9월 말 PF 유동화증권 중 단기 상품 비중은 73.5%(37조1000억원). 한국은행은 만기 연장 차질과 채무보증 부담에 대비한 충당금 및 현금 확보를 강조.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>기업회생 신청과 해외 영업 유지:</b> 농기계 기업 대동은 2026년 12월 18일 서울회생법원에 기업회생절차 개시와 자율구조조정지원(ARS) 프로그램 적용을 신청. 9월 말 총차입금은 1조660억원으로 2022년 말 6210억원 대비 증가. 3분기 누적 영업이익은 전년 동기 대비 83.3% 감소한 79억원. 대동USA는 회생 신청 대상에 포함되지 않으며, 미국 딜러들에게 제품 출하와 부품 공급 등 기존 사업을 유지하겠다는 방침을 전달. 다만 신형 트랙터의 모델별 출시 일정은 변경 가능성을 언급.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>지역 중소기업 금융 및 은행 통합 검토:</b> BNK금융지주는 부산은행과 경남은행의 통합 필요성과 실행 가능성을 검토하기로 했으나 합병 여부·방식·일정은 미확정. 한국은행 울산본부에 따르면 2026년 3분기 울산지역 기업대출 증가액 3032억원 중 중소기업 대출 증가액은 98억원. 울산시는 은행 통합 논의와 관련해 지역 여신심사 기능 강화 등을 요구. 경남은행은 울산시·울산신용보증재단과 협약을 통해 소상공인 대상 125억원 규모 저금리 대출 및 25억원 특별출연을 통한 375억원 규모 보증 지원에 나선 바 있음.</div>
+</div>
+
+<div class="event-card" style="margin-bottom:16px;">
+<div class="event-text"><b>청년창업기업 정책보증 확대:</b> NH농협은행은 12월 23일 신용보증기금과 1000억원 규모 협약보증 대출 지원을 위한 업무협약 체결. 농협은행이 50억원을 특별출연하며 지원 대상은 대표자가 만 17~39세인 창업 7년 이내 기업. 기업당 대출 한도는 최대 3억원이며 최초 3년간 보증비율 100% 적용과 보증료 지원 계획. 청년창업 금융지원 사업은 총 7개 은행, 1조원 규모로 확대.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">💥 핵심 인사이트</div>
+
+<div class="insight-opportunity">
+<div class="insight-title">기회 요인</div>
+<div class="insight-content">
+기업구조조정촉진법 유효기간 연장으로 금융채권자 중심 워크아웃 제도의 연속성이 유지될 수 있다는 점에서 기업여신 사후관리 및 채무조정 협의 체계의 안정성 참고 가능.<br><br>
+신용보증기금의 협약보증 확대와 지역 금융기관의 중소기업 지원 사례를 통해 보증부 기업금융의 지원 대상·보증비율·금융기관별 역할 분담을 살펴볼 여지.
+</div>
+</div>
+
+<div class="insight-risk">
+<div class="insight-title">위협/리스크 요인</div>
+<div class="insight-content">
+부실징후기업 증가와 중소기업 비중 확대에 따른 기업여신의 신용위험 및 채권 회수 여건 확인 필요.<br><br>
+비수도권 PF의 높은 연체율과 고위험 사업장 비중, 단기 유동화증권 중심 조달 구조에 따른 만기 불일치 및 채무보증 부담 모니터링 필요.
+</div>
+</div>
+
+<div class="section-title">영향 시점</div>
+<div class="timeline">
+
+<div class="tl-item">
+<div class="tl-dot short"></div>
+<div class="tl-label short">단기</div>
+<div class="tl-content short">기업구조조정 제도 운영 관점에서 기촉법 개정안의 공포·시행 여부와 워크아웃 관련 후속 결정 확인 필요.</div>
+</div>
+
+<div class="tl-item">
+<div class="tl-dot mid"></div>
+<div class="tl-label mid">중기</div>
+<div class="tl-content mid">PF 건전성 관리 관점에서 지역별 연체율과 향후 1년 내 고위험 사업장의 부실 현실화 여부 모니터링 필요.</div>
+</div>
+
+<div class="tl-item">
+<div class="tl-dot long"></div>
+<div class="tl-label long">장기</div>
+<div class="tl-content long">기업구조조정 제도의 지속성 측면에서 2030년 12월 31일 기촉법 유효기간 만료 전 추가 입법 논의 살펴볼 만함.</div>
+</div>
+
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🏢 경쟁사 동향</div>
+<div class="competitor-card">
+<div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🎯 영향도 분석</div>
+
+<div class="impact-row">
+<div class="impact-label short"><b>단기 기회/리스크</b></div>
+<div class="impact-content">
+<ul>
+<li>기업여신 건전성 관리 관점에서 금융감독원의 부실징후기업 신용위험평가 결과와 C·D등급 기업의 업종별 분포 확인 필요.</li>
+<li>PF 유동성 위험 관리 관점에서 단기 유동화증권 만기 집중도와 채무보증 제공 금융회사의 유동성 관련 공시 모니터링 필요.</li>
+</ul>
+</div>
+</div>
+
+<div class="impact-row">
+<div class="impact-label mid"><b>중기 고려사항</b></div>
+<div class="impact-content">
+<ul>
+<li>기업 구조조정 및 채권 회수 관점에서 워크아웃 진행 기업의 채무조정 결과와 신규 자금 지원 관련 공시 확인 필요.</li>
+<li>보증부 중소기업 금융시장 관점에서 협약보증 대출의 실제 집행 규모와 지원 대상별 이용 현황 살펴볼 만함.</li>
+</ul>
+</div>
+</div>
+
+<div class="impact-row" style="margin-bottom:16px;">
+<div class="impact-label ai"><b>AI 분석 제안</b></div>
+<div class="impact-content">
+<ul>
+<li>지역별 기업금융 수요 측면에서 울산지역 대기업·중소기업 대출 증가폭 차이와 후속 여수신 통계의 변화도 참고 가능.</li>
+<li>기업회생 관련 거래 지속성 측면에서 회생 신청 기업의 해외 자회사 영업 유지 여부와 연결 재무제표 변동 추이 살펴볼 여지.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🔗 출처 기사</div>
+
+<div class="source-card">
+<a href="https://www.munhwa.com/article/11640932?ref=naver" target="_blank" rel="noopener noreferrer">→ 부실징후기업 308곳, 17년 만에 최다…기업 워크아웃 4년 연장</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.mt.co.kr/finance/2026/12/23/2026122316462999914" target="_blank" rel="noopener noreferrer">→ '부실기업 워크아웃' 2030년까지 연장…기촉법 개정안 국회 통과</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.hankyung.com/article/2026122388041" target="_blank" rel="noopener noreferrer">→ PF 부실 덜어냈지만 지방은 여전히 '위험'</a>
+</div>
+
+<div class="source-card">
+<a href="https://biz.chosun.com/industry/business-venture/2026/12/24/73UVVSIZNRHL5OEQYMMG275WO4/?utm_source=naver&amp;utm_medium=original&amp;utm_campaign=biz" target="_blank" rel="noopener noreferrer">→ [단독] '회생 신청' 대동, 美 딜러에 "신형 트랙터 출시, 공급계획 유지" 공문</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.ajunews.com/view/20261223183732752" target="_blank" rel="noopener noreferrer">→ [이슈앤이슈] 부산·경남은행 합병론…울산시 지역금융의 향방은</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.newsis.com/view/NISX20261223_0003921684" target="_blank" rel="noopener noreferrer">→ NH농협은행, 신보와 청년창업기업에 1000억 금융지원 협약</a>
+</div>
+
+</div>
+</div>
