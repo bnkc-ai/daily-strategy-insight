@@ -1,0 +1,265 @@
+<style>
+body {
+  background: #F5F4F0;
+  font-family: -apple-system, 'Malgun Gothic', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.wrap {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.section {
+  margin-bottom: 16px;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+}
+.brief-card {
+  background: #E6F1FB;
+  border-left: 4px solid #185FA5;
+  border-radius: 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.brief-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #185FA5;
+  margin-bottom: 6px;
+}
+.brief-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #0C447C;
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.issue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.issue-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #E8E6DE;
+  box-sizing: border-box;
+}
+.issue-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.tag-region {
+  background: #EEEDFE;
+  color: #3C3489;
+}
+.tag-정치 {
+  background: #F3E8FF;
+  color: #6D28D9;
+}
+.tag-경제,
+.tag-산업 {
+  background: #DCFCE7;
+  color: #047857;
+}
+.tag-사회 {
+  background: #FAEEDA;
+  color: #854F0B;
+}
+.tag-재해 {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
+.tag-국제관계,
+.tag-외교 {
+  background: #E6F1FB;
+  color: #185FA5;
+}
+.tag-규제,
+.tag-정책 {
+  background: #FEF3C7;
+  color: #B45309;
+}
+.issue-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.issue-text b {
+  color: #A32D2D;
+}
+.note-card {
+  background: #FEF3C7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-left: 3px solid #B45309;
+  box-sizing: border-box;
+}
+.note-content {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #633806;
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.note-content b {
+  color: #A32D2D;
+}
+.note-card.unconfirmed {
+  border-left: none;
+  background: #F1EFE8;
+}
+.note-card.unconfirmed .note-content {
+  color: #888780;
+}
+.source-note {
+  font-size: 11px;
+  color: #888780;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.source-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.source-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+.source-card a {
+  color: #185FA5;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.source-card a:hover {
+  text-decoration: underline;
+}
+.source-card a:focus-visible {
+  outline: 2px solid #185FA5;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+@media (max-width: 480px) {
+  .brief-body {
+    font-size: 14px;
+  }
+  .issue-text,
+  .note-content {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+  .source-card a {
+    font-size: 12px;
+  }
+}
+</style>
+
+<div class="wrap">
+
+  <section class="section">
+    <h3 class="section-title">🌏 오늘의 지역 요약</h3>
+    <div class="brief-card">
+      <div class="brief-label">TODAY BRIEF</div>
+      <p class="brief-body">미얀마 정부는 성탄절 36시간 휴전과 2027년 2월 평화회담 계획을 발표했다. 캄보디아는 충남도와 계절근로자 도입 협약을 체결했으며, 카자흐스탄에서는 중국 메르스 확진 사례와 관련한 바이러스 유전적 연관성 조사가 진행되고 있다.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">📌 주요 이슈</h3>
+    <ul class="issue-list">
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">미얀마</span>
+          <span class="tag tag-정치">정치</span>
+        </div>
+        <p class="issue-text">미얀마 민 아웅 흘라잉 대통령은 2026년 12월 24일 오후 6시부터 26일 오전 6시까지 36시간 동안 소수민족 무장단체 등을 대상으로 군사작전을 중단하겠다고 발표했다. 휴전 기간에도 정부군의 자위권 행사는 유지된다. 미얀마 정부는 2026년 12월 28~30일 전국 9개 지역에서 예비 평화회담을 개최하고, 2027년 2월 5~9일 수도 네피도에서 정식 평화회담을 추진할 계획이다. 반면 민주 진영 임시정부인 국민통합정부(NUG)는 휴전 발표를 신뢰할 수 없다는 입장을 밝혔다. 보도에 따르면 2021년 2월 군사 쿠데타 이후 이어진 내전으로 사망자가 10만 명을 넘었으며, 피란민은 400만 명 이상 발생한 것으로 알려졌다.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">캄보디아</span>
+          <span class="tag tag-경제">경제</span>
+        </div>
+        <p class="issue-text">충청남도는 2026년 12월 24일 캄보디아 노동직업훈련부와 외국인 계절근로자 도입을 위한 통합 업무협약을 체결했다. 충남도 내 14개 시·군도 참여해 근로자 선발·송출, 무단이탈 방지, 근로조건 준수 및 권익 보호 등에 관한 개별 협약을 맺었다. 충남도는 기존 라오스 중심의 계절근로자 도입 체계를 캄보디아까지 확대하고 공공 중심의 인력 수급 체계를 강화할 방침이다. 충남도의 외국인 계절근로자 유치 규모는 2023년 3,933명, 2024년 7,804명, 2025년 1만 1,608명으로 증가했으며, 충남도는 2026년 유치 규모가 1만 3,000명을 넘어설 것으로 전망했다. 충남도는 이번 협약을 통해 농촌 인력 수급의 불확실성이 줄어들 것으로 기대하고 있다.</p>
+      </li>
+
+      <li class="issue-card" style="margin-bottom:16px;">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+          <span class="tag tag-사회">사회</span>
+        </div>
+        <p class="issue-text">세계보건기구(WHO) 전문가 그룹은 2026년 12월 24일 중국 신장위구르자치구 우루무치시에서 발생한 중동호흡기증후군(MERS·메르스) 확진 사례와 카자흐스탄 낙타에서 발견된 바이러스 사이의 유전적 유사성을 발표했다. 중국 당국에 따르면 확진자 3명 중 1명에게서 확보한 바이러스 유전체 서열이 카자흐스탄 낙타에서 확인된 바이러스와 99.87% 일치했다. 카자흐스탄에서는 2025년 12월 낙타 호흡기 질환이 발생했으며, 단봉낙타와 쌍봉낙타에서 메르스 바이러스 B5 계통이 발견됐다. 중국 보건당국은 2026년 12월 18일 우루무치에서 확진자 3명이 발생하고 이 가운데 1명이 사망했다고 WHO에 통보했다. WHO는 유전적 유사성만으로 감염 경로를 확정할 수 없으며, 동물 이동과 교역을 통한 확산 가능성에 대한 추가 조사가 필요하다고 밝혔다.</p>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">⚠️ 참고 시 유의점</h3>
+
+    <div class="note-card">
+      <p class="note-content">미얀마 정부가 발표한 36시간 휴전은 군경의 자위권 행사를 허용하는 조건부 조치이며, 민주 진영 국민통합정부(NUG)는 휴전의 신뢰성에 의문을 제기했다. 2027년 2월 평화회담은 정부가 발표한 추진 계획으로, 소수민족 무장단체의 실제 참여 여부나 협상 결과는 확인되지 않았다.</p>
+    </div>
+
+    <div class="note-card">
+      <p class="note-content">캄보디아 계절근로자 도입 협약에는 근로자 선발과 송출뿐 아니라 무단이탈 방지, 근로조건 준수 및 권익 보호에 관한 사항이 포함됐다. 충남도는 민간 브로커 개입을 억제하고 근로자의 입국부터 현장 적응까지 지원하는 공공 중심의 운영 체계를 강화할 계획이다.</p>
+    </div>
+
+    <div class="note-card" style="margin-bottom:16px;">
+      <p class="note-content">WHO는 중국과 카자흐스탄에서 확인된 메르스 바이러스의 유전적 유사성이 직접적인 감염 경로를 입증하지는 않는다고 설명했다. 중국 확진자 3명 사이의 역학적 연관성과 낙타 또는 낙타 유래 제품에 대한 직접 노출은 확인되지 않았으며, 감염원 조사가 진행 중이다. WHO는 중앙아시아의 낙타 및 감염 취약 동물에 대한 감시 강화와 국가 간 바이러스 유전체 정보 공유를 강조했다.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3 class="section-title">🔗 출처 기사</h3>
+    <ul class="source-list">
+
+      <li class="source-card">
+        <a href="https://www.yna.co.kr/view/AKR20261224126100084?input=1195m" target="_blank" rel="noopener noreferrer">→ 미얀마 대통령 "평화로운 성탄절 위해 반군과 36시간 일시휴전"</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.yna.co.kr/view/AKR20261224127900063?input=1195m" target="_blank" rel="noopener noreferrer">→ 충남도, 캄보디아와 계절근로자 도입 협약…"농촌 인력난 해소"</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.yna.co.kr/view/AKR20261225003000099?input=1195m" target="_blank" rel="noopener noreferrer">→ WHO 전문가들 "중국 메르스, 카자흐 낙타 바이러스와 유전적 유사"</a>
+      </li>
+
+    </ul>
+  </section>
+
+</div>
