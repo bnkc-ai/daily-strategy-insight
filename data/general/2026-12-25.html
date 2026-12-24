@@ -1,0 +1,171 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;color:#2C2C2A;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content p{margin:0 0 12px;}
+.competitor-content p:last-child{margin-bottom:0;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;margin-bottom:8px;}
+.impact-label{box-sizing:border-box;width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;overflow-wrap:anywhere;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+
+<div class="summary-card">
+<div class="summary-label">🔥 핵심 한줄 요약</div>
+<div class="summary-body">보험 불완전판매 방지법 발의로 상품 비교·설명 및 사후관리 의무 강화 추진…캐피탈업계 소비자보호 체계 참고</div>
+</div>
+
+<div class="section">
+<div class="section-title">📌 무슨 일이 일어나고 있나</div>
+
+<div class="event-card">
+<div class="event-text"><b>보험 불완전판매 방지 법안 발의:</b> 박성훈 국민의힘 의원은 24일 보험업법 일부개정법률안을 대표발의. 대형 법인보험대리점(GA)에 동종·유사 보험상품 3개 이상 비교·설명, 추천 사유 고지, 설계사 변경에 따른 상담·민원 창구 변경 통지 의무를 부과하는 내용. 형식적 확인서 징구 및 허위 기재 금지 위반 시 1,000만원 이하 과태료 부과 추진. 현재 발의 단계로 시행 확정은 아님.</div>
+</div>
+
+<div class="event-card">
+<div class="event-text"><b>KB금융그룹 조직개편 및 KB캐피탈 임원 인사:</b> KB금융그룹은 24일 2027년 조직개편과 경영진 인사를 발표. 지주에 AI플랫폼·WM·SME·CIB·자본시장·글로벌·보험 등 7개 사업부문총괄을 신설하고 계열사 간 시너지 관리체계를 개편. KB캐피탈에서는 이윤희 리테일관리본부장과 최전식 기업심사본부장이 전무로 승진하고, 강금남 투자금융본부장·김태형 영업채널본부장·서춘길 준법감시인을 상무로 신규 선임.</div>
+</div>
+
+<div class="event-card" style="margin-bottom:16px;">
+<div class="event-text"><b>미래에셋그룹 투자금융 협업:</b> 미래에셋벤처투자는 2026년 약 1조원 규모의 신규 펀딩을 진행하고 운용사 출자금(GP커밋) 약 1,000억원을 부담했다고 설명. 2027년 1월 3,000억원 규모 국민연금 벤처펀드 결성을 앞두고 있으며, 미래에셋캐피탈과 미국 디지털은행 에레보르에 공동 투자한 사례도 소개. 정책펀드 투자 제약에 대응해 자기자본을 활용하는 투자 구조가 주요 특징.</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">💥 핵심 인사이트</div>
+
+<div class="insight-opportunity">
+<div class="insight-title"><b>기회 요인</b></div>
+<div class="insight-content">
+보험상품 비교·설명 및 사후관리 의무화 추진을 금융상품 판매 과정의 소비자보호 기준 강화 사례로 참고 가능.<br><br>
+KB금융그룹의 사업부문별 통합 관리체계와 미래에셋그룹의 계열사 공동투자를 캐피탈업계 조직 운영 및 투자금융 협업 사례로 살펴볼 여지.
+</div>
+</div>
+
+<div class="insight-risk">
+<div class="insight-title"><b>위협/리스크 요인</b></div>
+<div class="insight-content">
+보험업법 개정안에 비교·설명 의무 위반 및 허위 확인서 작성에 대한 과태료 규정이 포함된 만큼, 보험 모집채널의 설명 책임과 사후관리 부담 변화 확인 필요.<br><br>
+캐피탈업계 투자금융 관점에서 자기자본 활용 투자에 따른 투자위험 관리와 투자 대상별 자금조달 구조를 살펴볼 만함.
+</div>
+</div>
+
+<div class="section-title">영향 시점</div>
+<div class="timeline">
+<div class="tl-item">
+<div class="tl-dot short"></div>
+<div class="tl-label short">단기</div>
+<div class="tl-content short">금융소비자보호 제도 관점에서 보험업법 개정안의 국회 심의 진행 상황 확인 필요.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot mid"></div>
+<div class="tl-label mid">중기</div>
+<div class="tl-content mid">투자금융 관점에서 미래에셋벤처투자의 2027년 1월 예정 국민연금 벤처펀드 결성 결과와 자기자본 활용 투자 구조를 살펴볼 만함.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot long"></div>
+<div class="tl-label long">장기</div>
+<div class="tl-content long">해당 없음</div>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🏢 경쟁사 동향</div>
+<div class="competitor-card">
+<div class="competitor-content">
+<p><b>KB캐피탈:</b> 2027년 경영진 인사에서 리테일관리·기업심사본부장 전무 승진과 투자금융·영업채널본부장 및 준법감시인 상무 신규 선임을 발표했으며, 관리·심사·투자금융·영업채널 부문 임원 구성이 변경됨.</p>
+<p><b>미래에셋캐피탈:</b> 미래에셋벤처투자와 협업해 미국 디지털은행 에레보르에 투자했으며, 그룹 차원의 투자금융 협업 사례가 확인됨.</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🎯 영향도 분석</div>
+
+<div class="impact-row">
+<div class="impact-label short"><b>단기 기회/리스크</b></div>
+<div class="impact-content">
+• 금융소비자보호 제도 관점에서 보험업법 개정안의 비교·설명 의무 적용 대상과 국회 심의 결과 확인 필요.<br><br>
+• 캐피탈업계 조직 운영 관점에서 KB캐피탈의 리테일관리·기업심사·준법감시 담당 임원 변경 이후 조직 운영 방향 모니터링 필요.
+</div>
+</div>
+
+<div class="impact-row">
+<div class="impact-label mid"><b>중기 고려사항</b></div>
+<div class="impact-content">
+• 투자금융 운용 관점에서 미래에셋벤처투자의 신규 펀드 결성 이후 투자 집행 규모와 운용 현황 확인 필요.<br><br>
+• 여신전문금융업권의 계열사 협업 관점에서 KB금융그룹의 사업부문총괄 신설 이후 캐피탈 관련 사업 연계 움직임을 살펴볼 만함.
+</div>
+</div>
+
+<div class="impact-row" style="margin-bottom:16px;">
+<div class="impact-label ai"><b>AI 분석 제안</b></div>
+<div class="impact-content">
+• 금융상품 판매채널의 소비자보호 측면에서 보험업법 개정안의 설명·고지·사후관리 항목과 여신전문금융업권의 관련 규정 비교 분석도 참고 가능.<br><br>
+• 투자금융 수익성 측면에서 미래에셋그룹의 자기자본투자와 펀드 출자 방식별 자금 활용 특성 비교도 살펴볼 만함.
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">🔗 출처 기사</div>
+
+<div class="source-card">
+<a href="https://www.m-joongang.com/news/articleView.html?idxno=403500" target="_blank">→ 박성훈 의원, 보험 불완전판매 방지법 발의…"소비자 보호 강화"</a>
+</div>
+
+<div class="source-card">
+<a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=455321" target="_blank">→ KB금융지주 사업총괄을 은행·증권 임원에 맡긴다, 이재근 첫 조직개편 '원팀'에 무게</a>
+</div>
+
+<div class="source-card">
+<a href="https://dealsite.co.kr/articles/175265" target="_blank">→ 미래에셋 15년 원클럽맨…김경모의 책임투자론</a>
+</div>
+</div>
+
+</div>
