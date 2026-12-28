@@ -1,0 +1,294 @@
+<style>
+body {
+  background: #F5F4F0;
+  font-family: -apple-system, 'Malgun Gothic', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.wrap {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.wrap * {
+  box-sizing: border-box;
+}
+.section-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2C2C2A;
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+.brief-card {
+  background: #E6F1FB;
+  border-left: 4px solid #185FA5;
+  border-radius: 0;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.brief-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #185FA5;
+  margin-bottom: 6px;
+}
+.brief-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #0C447C;
+}
+.issue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.issue-card {
+  background: #FFFFFF;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border: 1px solid #E8E6DE;
+}
+.issue-tags {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.tag-region {
+  background: #EEEDFE;
+  color: #3C3489;
+}
+.tag-정치 {
+  background: #F3E8FF;
+  color: #6D28D9;
+}
+.tag-경제,
+.tag-산업 {
+  background: #DCFCE7;
+  color: #047857;
+}
+.tag-사회 {
+  background: #FAEEDA;
+  color: #854F0B;
+}
+.tag-재해 {
+  background: #FCEBEB;
+  color: #A32D2D;
+}
+.tag-국제관계,
+.tag-외교 {
+  background: #E6F1FB;
+  color: #185FA5;
+}
+.tag-규제,
+.tag-정책 {
+  background: #FEF3C7;
+  color: #B45309;
+}
+.issue-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #2C2C2A;
+  margin: 0;
+}
+.issue-text b,
+.issue-text strong {
+  color: #A32D2D;
+  font-weight: 700;
+}
+.note-card {
+  background: #FEF3C7;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  border-left: 3px solid #B45309;
+}
+.note-content {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #633806;
+  margin: 0;
+}
+.note-content b {
+  color: #A32D2D;
+}
+.note-card.unconfirmed {
+  background: #F1EFE8;
+  border-left: none;
+}
+.note-card.unconfirmed .note-content {
+  color: #888780;
+}
+.source-note {
+  font-size: 11px;
+  color: #888780;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+.source-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.source-card {
+  background: #F1EFE8;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+}
+.source-card a {
+  color: #185FA5;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.source-card a:hover {
+  text-decoration: underline;
+}
+.source-card a:focus-visible {
+  outline: 2px solid #185FA5;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+@media (max-width: 480px) {
+  .brief-body {
+    font-size: 14px;
+  }
+  .issue-text {
+    font-size: 13px;
+  }
+  .issue-card {
+    padding: 12px;
+  }
+  .source-card {
+    padding: 10px 12px;
+  }
+}
+</style>
+
+<div class="wrap">
+
+  <section>
+    <h3 class="section-title">🌏 오늘의 지역 요약</h3>
+    <div class="brief-card">
+      <div class="brief-label">TODAY BRIEF</div>
+      <div class="brief-body">인도네시아에서는 포스코인터내셔널이 가스전 인수와 LNG 생산 확대를 추진했다. 캄보디아에서는 계절근로자 송출 절차를 둘러싼 법적 문제가 발생했으며, 카자흐스탄에서는 한국 우주기업의 관측 데이터 수출이 확대되고 있다.</div>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">📌 주요 이슈</h3>
+    <ul class="issue-list">
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">인도네시아</span>
+        </div>
+        <p class="issue-text"><strong>포스코인터내셔널, 북수마트라 해상 가스전 인수 및 LNG 사업 확대 추진.</strong> 포스코인터내셔널은 2026년 12월 23일 영국 하버에너지와 인도네시아 북수마트라 해상 3개 광구의 참여 지분을 보유한 사업회사 지분 100%를 1억 2,000만 달러에 인수하는 계약을 체결했다. 인수 완료 목표는 2027년 2분기다. 회사가 평가한 3개 광구의 기발견 가스 자원은 총 4조 4,000억 입방피트이며, 인수 지분에 해당하는 물량은 약 1조 3,000억 입방피트다. 포스코인터내셔널은 2029년 11월부터 탕쿨로 가스전에서 연간 900억 입방피트의 천연가스를 생산·판매하고, 2034년부터 연간 390만 톤 규모의 LNG 생산을 추진할 계획이다. LNG 생산량 중 회사 지분에 해당하는 물량은 연간 약 125만 톤이다. 회사는 2029년부터 22년간 연평균 1억 3,200만 달러(약 1,800억 원)의 영업이익을 전망했다. 해당 수치는 회사의 사업 전망으로 실제 확정된 실적은 아니다.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">미얀마</span>
+        </div>
+        <p class="issue-text"><strong>포스코인터내셔널, 미얀마 가스전 수익 기반에서 인도네시아 등으로 사업 다변화.</strong> 포스코인터내셔널은 2000년 미얀마 해상 가스전 탐사에 착수해 2013년 상업생산을 시작했다. 보도에 따르면 미얀마 가스전은 회사 에너지사업 영업이익의 절반 이상을 차지하며, 2026년 3분기 누적 영업이익은 3,319억 원이다. 포스코인터내셔널은 인도네시아 가스전 개발을 통해 해외 천연가스 생산 기반을 확대할 계획이다. 한편 유엔이 2026년 12월 9일 발표한 미얀마 인도주의 지원계획에 따르면 국내 피란민은 400만 명을 넘어섰으며, 2027년 인도주의적 지원과 보호가 필요한 주민은 1,480만 명에 달할 것으로 전망됐다.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">캄보디아</span>
+        </div>
+        <p class="issue-text"><strong>캄보디아 계절근로자 송출 방식 관련 법적 분쟁 발생.</strong> 경주시에 따르면 2026년 12월 11일 캄보디아 계절근로자 48명 중 21명이 책임 인솔자 부재를 이유로 출국을 거부당했다. 문제 해결을 위해 현지에 파견된 경주시 공무원과 협력업체 동남아국제교류연구원(월드채널)의 한국인 통역 및 캄보디아인 직원 등 3명은 12월 13일 구금됐으며, 12월 23일 프놈펜 법원에 사건이 회부됐다. 경주시는 캄보디아 정부가 개인 초청 근로자의 단체 출국 방식과 알선업체를 통한 송출을 자국 법령에 저촉되는 것으로 판단하고 있다고 설명했다. 경주시는 외교부·법무부·주캄보디아 한국대사관과 협력해 법률 지원과 조기 석방을 추진하고 있으며, 계절근로자 송출 제도 전반을 개선하겠다고 밝혔다.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">라오스</span>
+        </div>
+        <p class="issue-text"><strong>곡성군, 라오스에서 2027년 공공형 계절근로자 90명 선발.</strong> 전남 곡성군은 2026년 12월 20~24일 라오스에 방문단 14명을 파견해 현지 면접과 관계기관 협의를 진행했다. 곡성군은 12월 21~22일 타파받군과 투라콤군에서 면접을 실시해 계절근로자 90명을 최종 선발했다. 선발 인원은 근로계약과 사증 발급 등의 절차를 거쳐 2027년 3~4월 한국에 입국할 예정이며, 곡성농협·석곡농협·옥과농협에 각각 30명씩 배치된다. 곡성군은 2023년 라오스와 계절근로자 도입 업무협약을 체결했으며, 2026년 누적 4,064농가에 10,525건의 인력 중개 실적을 기록했다고 밝혔다.</p>
+      </li>
+
+      <li class="issue-card">
+        <div class="issue-tags">
+          <span class="tag tag-region">카자흐스탄</span>
+        </div>
+        <p class="issue-text"><strong>한국 우주기업, 카자흐스탄 위성 데이터 및 지상국 사업 확대.</strong> 국내 초소형 위성 전문기업 나라스페이스는 2026년 9월 카자흐스탄 국영 우주공사와 메탄 관측 데이터 공급 계약을 체결했다. 해당 사업은 카자흐스탄 정유시설과 천연가스 시설의 메탄 배출 위치 및 배출량을 파악하는 데 필요한 위성 관측 정보를 제공하는 것이다. 위성 지상국 전문기업 컨텍은 2024년 카자흐스탄 국영 우주기업과 위성 광학 탑재체 및 영상 처리 시스템 개발 계약을 체결했다. 이어 2025년 말과 2026년 6월 카자흐스탄 정부 출연 연구기관으로부터 위성 지상국 구축 사업을 수주했다. 보도는 한국 우주기업의 해외 사업이 위성 장비 수출에서 관측 데이터와 지상국 구축 서비스로 확대되고 있다고 전했다.</p>
+      </li>
+
+      <li class="issue-card" style="margin-bottom:16px;">
+        <div class="issue-tags">
+          <span class="tag tag-region">태국</span>
+        </div>
+        <p class="issue-text"><strong>텔레픽스, 태국 위성통신 기업에 인공위성 및 지상국 일괄 공급 계약.</strong> 한국 우주 스타트업 텔레픽스는 태국 증권거래소 상장기업인 걸프스페이스테크놀로지(GST)와 고해상도 광학위성 2기, 지상국, 지상 소프트웨어 및 위성 발사 서비스를 일괄 공급하는 계약을 체결했다. 계약은 2026년 10월 30일 방콕에서 개최된 한·태국 스페이스 데이 이후 약 6주 만에 성사됐다. GST는 태국 걸프그룹 계열 위성통신 기업으로, 2026년 9월 사명을 변경하고 사업 영역 확대를 추진하고 있다. 텔레픽스와 GST는 태국 내 후속 위성 사업에서도 우선 협력하기로 했으며, 영상레이더 위성과 위성 광통신, 인공지능 기반 영상 분석 등으로 협력 범위를 확대할 계획이다.</p>
+      </li>
+
+    </ul>
+  </section>
+
+  <section>
+    <h3 class="section-title">⚠️ 참고 시 유의점</h3>
+
+    <div class="note-card">
+      <p class="note-content">캄보디아 계절근로자 관련 보도에 따르면 캄보디아 정부는 개인 초청 방식으로 모집된 근로자의 단체 출국과 알선업체를 통한 송출이 현지 법령에 저촉된다는 입장이다. 경주시는 해당 문제와 관련해 계절근로자 제도를 개선하겠다고 밝혔으며, 관련 형사사건의 사법 절차는 진행 중이다. 구금된 관계자들의 혐의가 최종 확정된 것은 아니다.</p>
+    </div>
+
+    <div class="note-card">
+      <p class="note-content">인도네시아 가스전과 관련해 포스코인터내셔널이 제시한 2029년 생산 개시, 2034년 LNG 생산 및 연평균 영업이익은 향후 사업계획과 회사 측 전망에 해당한다. 2단계 LNG 사업의 투자 규모는 상세 개발계획 수립과 2029년 내부 투자 승인 절차를 거쳐 확정될 예정이다.</p>
+    </div>
+
+    <div class="note-card" style="margin-bottom:16px;">
+      <p class="note-content">미얀마에서는 2026년 12월 31일 양곤에서 예정된 새해맞이 공연과 관련해 주최사의 군부 연계 의혹이 제기됐다. 한국 시민사회단체들은 공연 취소를 촉구했으며, 국회 이강일 의원실은 레인컴퍼니에 공연 출연 재검토를 요청했다. 주최사의 군부 연계 여부는 보도에서 제기된 의혹으로, 확인된 사실로 단정할 수 없다.</p>
+    </div>
+  </section>
+
+  <section>
+    <h3 class="section-title">🔗 출처 기사</h3>
+    <ul class="source-list">
+
+      <li class="source-card">
+        <a href="https://www.bloter.net/news/articleView.html?idxno=682530" target="_blank" rel="noopener noreferrer">→ [포스코인터 투자 줌인]① 가스전 넘은 LNG…인니서 그린 '빅피처'</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.asiatoday.co.kr/kn/view.php?key=20261228010010950" target="_blank" rel="noopener noreferrer">→ 포스코인터, 인니 가스전 ‘新캐시카우’로…연 1800억 ‘잭팟’ 기대</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298068&amp;CMPT_CD=P0010&amp;utm_source=naver&amp;utm_medium=newsearch&amp;utm_campaign=naver_news" target="_blank" rel="noopener noreferrer">→ "가수 비는 미얀마 시민들의 절박한 호소에 응답하십시오"</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.yna.co.kr/view/AKR20261228100951053?input=1195m" target="_blank" rel="noopener noreferrer">→ 캄보디아 계절근로자 데리러 간 경주시 공무원 현지서 재판 회부(종합)</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.newsis.com/view/NISX20261228_0003926503" target="_blank" rel="noopener noreferrer">→ 주낙영 시장 "캄보디아 구금 공무원…조기석방에 최선"</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.newsworker.co.kr/news/articleView.html?idxno=522003" target="_blank" rel="noopener noreferrer">→ 곡성군, '외국인 계절근로자 90명 선발'... 라오스 현지 면접</a>
+      </li>
+
+      <li class="source-card">
+        <a href="https://www.chosun.com/economy/tech_it/2026/12/29/ZZXKQTLM5FE4ND5L6KR23K5Q7Y/?utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=naver-news" target="_blank" rel="noopener noreferrer">→ 태국엔 인공위성, 남아공엔 지상국… 수출 영토 넓히는 K우주 기업들</a>
+      </li>
+
+    </ul>
+  </section>
+
+</div>
