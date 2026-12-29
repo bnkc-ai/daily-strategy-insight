@@ -1,0 +1,184 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;}
+.section{margin-bottom:16px;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;margin-bottom:8px;}
+.impact-label{width:100%;box-sizing:border-box;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;overflow-wrap:anywhere;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+
+<div class="wrap">
+
+  <div class="summary-card">
+    <div class="summary-label">🔥 핵심 한줄 요약</div>
+    <div class="summary-body">정부, 부동산 PF 금융규제 완화 2027년 6월까지 연장 결정…PF 연체율 4.58%로 상승</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">📌 무슨 일이 일어나고 있나</div>
+
+    <div class="event-card">
+      <div class="event-text">
+        <b>부동산 PF 규제 완화 연장 및 건전성 관리 강화</b><br>
+        금융위원회·금융감독원 등 관계기관은 2026년 12월 29일 부동산 PF 관련 한시적 금융규제 완화 조치를 2027년 6월 말까지 6개월 연장하기로 결정. 전 금융권 공통 조치 6건에는 신규 자금 공급 시 자산건전성 별도 분류 허용, PF 재구조화·정리 관련 임직원 면책 등이 포함. 보험·저축은행 업권에 적용되는 규제 완화 4건도 연장 결정.<br>
+        2026년 9월 말 PF 대출잔액은 118조4천억원으로 2분기 연속 증가했으며, PF 대출 연체율은 4.58%로 전 분기 대비 0.02%p 상승. 2026년 1~3분기 누적 신규 취급액은 60조2천억원으로 전년 동기 대비 8.6% 증가했으나, 3분기 단독 취급액은 19조9천억원으로 전년 동기 20조6천억원보다 감소.
+      </div>
+    </div>
+
+    <div class="event-card">
+      <div class="event-text">
+        <b>기업 회사채 발행 감소 및 신용등급별 조달 격차 확대</b><br>
+        금융감독원이 발표한 2026년 1~11월 일반 회사채 발행액은 35조3232억원으로 전년 동기 대비 33.2% 감소. BB등급 이하 발행액은 3300억원으로 95.3% 감소했고, BBB등급은 5950억원으로 64.3% 감소한 반면 AAA등급은 9조400억원으로 40.2% 증가.<br>
+        같은 기간 일반 회사채는 15조4562억원 순상환으로 전년 동기 9조6555억원 순발행에서 전환. AA-등급 3년물 회사채 금리는 2026년 초 연 3.459%에서 12월 28일 연 4.139%로 상승. 기업어음(CP) 발행액은 528조9734억원으로 전년 동기 대비 26.8%, 단기사채 발행액은 1593조1437억원으로 55.5% 증가.
+      </div>
+    </div>
+
+    <div class="event-card" style="margin-bottom:16px;">
+      <div class="event-text">
+        <b>홈플러스 기업회생 및 M&amp;A 절차 진행</b><br>
+        서울중앙지방공소청은 홈플러스의 820억원 규모 자산유동화 전자단기사채(ABSTB) 발행과 관련해 MBK파트너스 관계자 5명과 홈플러스 관계자 2명을 사기 및 자본시장법 위반 등 혐의로 불구속기소. 홈플러스 법인도 기소 대상에 포함.<br>
+        홈플러스는 기소 결정에 유감을 표명하고 사법절차를 통해 사실관계를 밝히겠다는 입장을 발표. 회사에 따르면 잠재적 인수자가 인수제안서를 제출했으며, 채권단과 법원의 최종 판단을 앞둔 상황. M&amp;A 완료 및 경영 정상화 여부는 아직 확정되지 않은 단계.
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">💥 핵심 인사이트</div>
+
+    <div class="insight-opportunity">
+      <div class="insight-title"><b>기회 요인</b></div>
+      <div class="insight-content">
+        PF 금융규제 완화 연장에 따른 정상화 가능 사업장 자금 공급 및 재구조화 여건을 살펴볼 여지.<br><br>
+        회사채 발행 감소와 CP·단기사채 발행 증가에 따른 기업 조달수단 변화 관점에서 운전자금·기업금융 수요 흐름 참고 가능.<br><br>
+        캠코의 2027년 PF 정상화 지원펀드 재정투입분 5000억원 예산 반영 확정 및 민간 운용사 10곳 선정에 따른 부실 사업장 정상화 지원체계 참고 가능.
+      </div>
+    </div>
+
+    <div class="insight-risk">
+      <div class="insight-title"><b>위협/리스크 요인</b></div>
+      <div class="insight-content">
+        PF 연체율 상승과 분양 지연에 따른 사업장별 상환재원 및 자산건전성 관리 관점에서 모니터링 필요.<br><br>
+        저신용등급 기업의 회사채 발행 감소와 회사채 금리 상승에 따른 기업 차환 부담 및 신용위험 변화 확인 필요.<br><br>
+        홈플러스 회생절차와 관련 형사재판 진행에 따른 채권 회수 및 인수절차 불확실성을 살펴볼 여지.
+      </div>
+    </div>
+
+    <div class="section-title">영향 시점</div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot short"></div>
+        <div class="tl-label short">단기</div>
+        <div class="tl-content short">PF 건전성 관리 관점에서 연체율과 사업장별 정상화 진행 상황 확인 필요.</div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot mid"></div>
+        <div class="tl-label mid">중기</div>
+        <div class="tl-content mid">2027년 6월 말 규제 완화 종료 예정 시점과 관련해 PF 신규 자금 공급 및 규제 재연장 결정 모니터링 필요.</div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-dot long"></div>
+        <div class="tl-label long">장기</div>
+        <div class="tl-content long">2028년 착공·준공 예정 사업장까지 확대되는 정부 밀착관리 체계 측면에서 사업장별 정상화 진행 상황을 살펴볼 만함.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🏢 경쟁사 동향</div>
+    <div class="competitor-card">
+      <div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🎯 영향도 분석</div>
+
+    <div class="impact-row">
+      <div class="impact-label short"><b>단기 기회/리스크</b></div>
+      <div class="impact-content">
+        • PF 여신 건전성 관점에서 연체율과 신규 취급액의 분기별 변화 확인 필요.<br><br>
+        • 기업 운전자금 여신 관점에서 회사채 신용등급별 발행 규모와 CP·단기사채 조달금리 추이 모니터링 필요.
+      </div>
+    </div>
+
+    <div class="impact-row">
+      <div class="impact-label mid"><b>중기 고려사항</b></div>
+      <div class="impact-content">
+        • PF 정상화 금융지원 관점에서 캠코 지원펀드 운용 개시 및 채권 인수 대상 확대에 따른 적용 조건 확인 필요.<br><br>
+        • 기업회생 관련 채권관리 관점에서 홈플러스 M&amp;A에 대한 채권단·법원 판단 및 회생절차 진행 상황 모니터링 필요.
+      </div>
+    </div>
+
+    <div class="impact-row" style="margin-bottom:16px;">
+      <div class="impact-label ai"><b>AI 분석 제안</b></div>
+      <div class="impact-content">
+        • 기업 신용위험 분석 측면에서 신용등급별 회사채 순발행·순상환 구조와 기업 조달수단 변화의 비교 분석도 참고 가능.<br><br>
+        • 부동산 PF 사업성 분석 측면에서 정부가 발표하는 지역별·용도별 PF 통계를 활용한 사업장 특성별 비교도 살펴볼 만함.
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🔗 출처 기사</div>
+
+    <div class="source-card">
+      <a href="https://www.nocutnews.co.kr/news/6628479?utm_source=naver&amp;utm_medium=article&amp;utm_campaign=20261229142716" target="_blank" rel="noopener noreferrer">→ 고금리에 부동산 PF 연체율 올라…규제완화 6개월 연장</a>
+    </div>
+
+    <div class="source-card">
+      <a href="https://www.hankyung.com/article/202612298789i" target="_blank" rel="noopener noreferrer">→ 위축된 기업 자금조달…올해 회사채 발행 33% 줄었다</a>
+    </div>
+
+    <div class="source-card">
+      <a href="https://biz.heraldcorp.com/article/10983261?ref=naver" target="_blank" rel="noopener noreferrer">→ 홈플러스, 기소 결정에 “깊은 유감…M&amp;A·정상화 전념”</a>
+    </div>
+  </div>
+
+</div>
