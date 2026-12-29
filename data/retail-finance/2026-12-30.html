@@ -1,0 +1,182 @@
+<style>
+body{background:#F5F4F0;font-family:-apple-system,'Malgun Gothic',sans-serif;}
+.wrap{max-width:100%;margin:0;padding:0;box-sizing:border-box;}
+.wrap *{box-sizing:border-box;}
+.section-title{font-size:13px;font-weight:600;color:#2C2C2A;margin-bottom:8px;}
+.summary-card{background:#FCEBEB;border-left:4px solid #A32D2D;border-radius:0;padding:14px 16px;margin-bottom:16px;}
+.summary-label{font-size:11px;font-weight:600;color:#A32D2D;margin-bottom:6px;}
+.summary-body{font-size:15px;line-height:1.6;color:#501313;}
+.event-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;border-left:3px solid #888780;margin-bottom:8px;}
+.event-text{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.event-text b{color:#A32D2D;}
+.event-text ul{margin:8px 0 0;padding-left:18px;}
+.event-text ul li{margin-bottom:5px;}
+.event-text ul li:last-child{margin-bottom:0;}
+.insight-opportunity{background:#E1F5EE;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-risk{background:#FCEBEB;border-radius:10px;padding:10px 14px;margin-bottom:8px;}
+.insight-title{font-size:11px;font-weight:600;margin-bottom:4px;}
+.insight-opportunity .insight-title{color:#0F6E56;}
+.insight-risk .insight-title{color:#A32D2D;}
+.insight-content{font-size:13px;line-height:1.6;color:#2C2C2A;}
+.insight-risk b{color:#A32D2D;}
+.timeline{position:relative;padding-left:20px;margin-bottom:16px;}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:#D3D1C7;}
+.tl-item{position:relative;margin-bottom:12px;}
+.tl-item:last-child{margin-bottom:0;}
+.tl-dot{position:absolute;left:-20px;top:6px;width:14px;height:14px;border-radius:50%;}
+.tl-dot.short{background:#A32D2D;}
+.tl-dot.mid{background:#BA7517;}
+.tl-dot.long{background:#185FA5;}
+.tl-label{font-size:11px;font-weight:600;margin-bottom:3px;}
+.tl-label.short{color:#A32D2D;}
+.tl-label.mid{color:#BA7517;}
+.tl-label.long{color:#185FA5;}
+.tl-content{font-size:12px !important;line-height:1.5;border-radius:8px !important;padding:8px 10px !important;}
+.tl-content.short{background:#FCEBEB !important;color:#501313 !important;}
+.tl-content.mid{background:#FAEEDA !important;color:#633806 !important;}
+.tl-content.long{background:#E6F1FB !important;color:#0C447C !important;}
+.competitor-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:16px;}
+.competitor-content{font-size:13px;color:#444441;line-height:1.6;}
+.competitor-content b{color:#A32D2D;}
+.impact-row{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;margin-bottom:8px;}
+.impact-label{width:100%;padding:8px 12px;text-align:left;font-size:11px;font-weight:600;}
+.impact-label.short{background:#FAEEDA;color:#854F0B;}
+.impact-label.mid{background:#E6F1FB;color:#0C447C;}
+.impact-label.ai{background:#EEEDFE;color:#3C3489;}
+.impact-content{background:#F1EFE8;flex:1;padding:10px 12px;font-size:13px;line-height:1.6;color:#2C2C2A;}
+.impact-content b{color:#A32D2D;}
+.source-note{font-size:11px;color:#888780;margin-bottom:8px;line-height:1.5;}
+.source-card{background:#F1EFE8;border-radius:10px;padding:10px 14px;margin-bottom:8px;list-style:none;}
+.source-card a{color:#185FA5;text-decoration:none;font-size:12px;line-height:1.5;overflow-wrap:anywhere;}
+.source-list{list-style:none;margin:0;padding:0;}
+@media(min-width:600px){
+.impact-row{flex-direction:row;}
+.impact-label{width:90px;min-width:90px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;word-break:keep-all;}
+}
+</style>
+<div class="wrap">
+
+<div class="summary-card">
+<div class="summary-label">🔥 핵심 한줄 요약</div>
+<div class="summary-body">한국은행 발표, 2026년 11월 예금은행 신규 가계대출 평균금리 연 5.11%…서민금융 지원 확대 추진</div>
+</div>
+
+<div class="section-title">📌 무슨 일이 일어나고 있나</div>
+
+<div class="event-card">
+<div class="event-text">
+<b>가계대출 금리 상승 및 이자 부담 확대</b>
+<ul>
+<li>한국은행이 2026년 12월 29일 발표한 통계에 따르면, 11월 예금은행 신규 취급액 기준 가계대출 가중평균금리는 연 5.11%로 전월 대비 0.09%포인트 상승.</li>
+<li>신규 가계대출 중 연 5.0~6.0% 미만 금리 적용 비중은 35%로 전월(31%) 대비 4%포인트 상승했으며, 2022년 11월 이후 최고 수준.</li>
+<li>연 4.5% 이상 금리 적용 비중은 77.7%로 2025년 11월(23.4%) 대비 54.3%포인트 확대.</li>
+<li>주택담보대출 평균금리는 연 4.96%로 전월 대비 0.02%포인트 하락했으나, 변동형 금리는 연 4.91%로 0.01%포인트 상승.</li>
+</ul>
+</div>
+</div>
+
+<div class="event-card">
+<div class="event-text">
+<b>고령층 가계부채 증가 및 연령별 대출 구조 변화</b>
+<ul>
+<li>5대 은행 자료에 따르면 75세 이상 개인대출 잔액은 2021년 말 20조116억원에서 2026년 6월 말 29조9536억원으로 49.7% 증가.</li>
+<li>같은 기간 25~29세 대출 잔액은 35조9215억원에서 29조4011억원으로 18.2% 감소.</li>
+<li>75세 이상 차주 1인당 평균 대출 잔액은 1억170만원으로 집계.</li>
+<li>전문가들은 고령층의 소득 기반 약화와 생활비·의료비 부담이 채무 상환 부담으로 이어질 가능성을 지적.</li>
+</ul>
+</div>
+</div>
+
+<div class="event-card" style="margin-bottom:16px;">
+<div class="event-text">
+<b>정책서민금융 확대 및 신용평가 체계 개선 추진</b>
+<ul>
+<li>금융위원회는 2027년 1월 기존 불법사금융예방대출을 확대·개편한 '민생지킴크레딧' 출시 예정.</li>
+<li>지원 대상은 신용평점 하위 50%이면서 연소득 3500만원 이하인 차주로, 연 4.5% 금리·최장 10년·최대 200만원 조건.</li>
+<li>최초 100만원 대출 후 6개월간 성실상환하면 추가 100만원 이용 가능하며, 연간 공급 계획은 6000억원.</li>
+<li>금융위는 2027년부터 햇살론 특례보증 성실상환자에게 연간 납입 이자의 50%를 환급하는 제도 도입 예정.</li>
+<li>징검다리론에는 3.5%포인트 이차보전을 신설할 계획이며, 평균 대출금리가 기존 연 7.3%에서 연 3%대로 낮아질 것으로 전망.</li>
+<li>금융위는 2027년 1월 실무협의체를 구성해 군 장병의 적금 성실납입 정보를 신용평가에 자동 반영하는 방안을 논의할 예정이며, 구체적인 가점 기준은 미확정.</li>
+</ul>
+</div>
+</div>
+
+<div class="section-title">💥 핵심 인사이트</div>
+
+<div class="insight-opportunity">
+<div class="insight-title"><b>기회 요인</b></div>
+<div class="insight-content">
+정책서민금융의 대출 한도 확대와 성실상환 인센티브 도입에 따른 저신용·저소득 차주의 제도권 금융 이용 기회 확대 가능성 참고 가능.<br><br>
+군 장병 적금 납입정보의 신용평가 반영 추진에 따른 금융거래 이력 부족 차주의 신용평가 정보 확충 가능성 살펴볼 여지.
+</div>
+</div>
+
+<div class="insight-risk">
+<div class="insight-title"><b>위협/리스크 요인</b></div>
+<div class="insight-content">
+예금은행 신규 가계대출 금리 상승에 따른 차주 이자 부담 확대와 가계 상환 여력 변화 가능성 모니터링 필요.<br><br>
+75세 이상 고령층 대출 잔액 증가와 소득 기반 취약성에 따른 고령 차주 채무 관리 부담 살펴볼 만함.
+</div>
+</div>
+
+<div class="section-title">영향 시점</div>
+<div class="timeline">
+<div class="tl-item">
+<div class="tl-dot short"></div>
+<div class="tl-label short">단기</div>
+<div class="tl-content short">2027년 1월 민생지킴크레딧 출시 예정에 따른 서민금융 상품 조건 및 공급 체계 관점에서 실제 시행 여부 확인 필요.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot mid"></div>
+<div class="tl-label mid">중기</div>
+<div class="tl-content mid">2027년 정책서민금융 확대 관점에서 성실상환자 지원제도 운영 현황과 가계대출 상환 여력 변화 모니터링 필요.</div>
+</div>
+<div class="tl-item">
+<div class="tl-dot long"></div>
+<div class="tl-label long">장기</div>
+<div class="tl-content long">2028년 이후 고령층 여신 관리 관점에서 연령별 대출 잔액 및 상환 부담 추이 살펴볼 만함.</div>
+</div>
+</div>
+
+<div class="section-title">🏢 경쟁사 동향</div>
+<div class="competitor-card">
+<div class="competitor-content">금일 수집 기사 검토 결과, 현재 부서와 키워드에 실질적으로 관련된 경쟁사 동향은 별도로 확인되지 않았습니다.</div>
+</div>
+
+<div class="section-title">🎯 영향도 분석</div>
+
+<div class="impact-row">
+<div class="impact-label short"><b>단기 기회/리스크</b></div>
+<div class="impact-content">
+가계신용대출 상품금리 관점에서 예금은행 신규 대출금리 분포와 금리 구간별 취급 비중 변화 확인 필요.<br><br>
+저신용 개인대출 관리 관점에서 정책서민금융 신규 상품의 실제 출시 조건과 기존 상품 간 대상 고객 중복 여부 모니터링 필요.
+</div>
+</div>
+
+<div class="impact-row">
+<div class="impact-label mid"><b>중기 고려사항</b></div>
+<div class="impact-content">
+개인신용평가 체계 관점에서 군 장병 적금 납입정보의 신용평가 반영 기준 확정 여부와 정보공유 체계 구축 현황 확인 필요.<br><br>
+고령층 개인대출 여신 관리 관점에서 연령별 대출 잔액 증가율과 차주 1인당 평균 대출 규모 변화 살펴볼 만함.
+</div>
+</div>
+
+<div class="impact-row" style="margin-bottom:16px;">
+<div class="impact-label ai"><b>AI 분석 제안</b></div>
+<div class="impact-content">
+가계대출 금리 유형별 구조 측면에서 고정형·변동형 주택담보대출 금리 격차와 신규 취급 비중 변화 참고 가능.<br><br>
+정책서민금융 지원 연계 측면에서 민생지킴크레딧·미소금융·징검다리론의 성실상환 기간별 이용 조건 비교 살펴볼 만함.
+</div>
+</div>
+
+<div class="section-title">🔗 출처 기사</div>
+<ul class="source-list">
+<li class="source-card"><a href="https://www.segye.com/newsView/20261229514698?OutUrl=naver" target="_blank" rel="noopener noreferrer">→ 금리 인상 본격화로 가계대출 이자 부담 가중</a></li>
+<li class="source-card"><a href="https://www.mk.co.kr/article/12245335" target="_blank" rel="noopener noreferrer">→ [단독] 20대 빚 줄일 때 70대는 더 빌렸다…75세 이상 은행빚 30조</a></li>
+<li class="source-card"><a href="https://www.newsis.com/view/NISX20261229_0003927793" target="_blank" rel="noopener noreferrer">→ 이억원 "불법사금융에 내몰리는 서민 여전…한 번의 지원으로 끝내지 않겠다"</a></li>
+<li class="source-card"><a href="https://www.etoday.co.kr/news/view/2666492" target="_blank" rel="noopener noreferrer">→ 이억원 금융위원장, 전통시장 찾아 서민금융 대책 알렸다</a></li>
+<li class="source-card"><a href="https://news.tf.co.kr/read/economy/2406743.htm" target="_blank" rel="noopener noreferrer">→ 이억원, 전통시장 찾아 "불법사금융 내몰리지 않도록 서민금융 강화"</a></li>
+<li class="source-card"><a href="https://biz.sbs.co.kr/article_hub/20000355655?division=NAVER" target="_blank" rel="noopener noreferrer">→ 장병내일적금 꾸준히 넣으면 신용점수 오른다…1월 TF 가동</a></li>
+</ul>
+
+</div>
